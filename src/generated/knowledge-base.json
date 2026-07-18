@@ -1,0 +1,1337 @@
+{
+  "documents": [
+    {
+      "title": "OT Second Brain Home",
+      "source": "Knowledge Base/00_Second Brain Home.md",
+      "chunks": 8
+    },
+    {
+      "title": "Model of Human Occupation",
+      "source": "Knowledge Base/01_Model of Human Occupation.md",
+      "chunks": 10
+    },
+    {
+      "title": "Diagnoses Through An OT Lens",
+      "source": "Knowledge Base/02_Diagnoses.md",
+      "chunks": 7
+    },
+    {
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "chunks": 13
+    },
+    {
+      "title": "Interventions",
+      "source": "Knowledge Base/04_Interventions.md",
+      "chunks": 8
+    },
+    {
+      "title": "Multi-Disciplinary Work",
+      "source": "Knowledge Base/05_Multi-disciplinary.md",
+      "chunks": 7
+    },
+    {
+      "title": "Environment",
+      "source": "Knowledge Base/06_Environment.md",
+      "chunks": 6
+    },
+    {
+      "title": "Therapeutic Use of Self",
+      "source": "Knowledge Base/07_Therapeutic Use of Self.md",
+      "chunks": 7
+    },
+    {
+      "title": "Case Examples",
+      "source": "Knowledge Base/08_Case Examples.md",
+      "chunks": 9
+    },
+    {
+      "title": "Rehab Potential and Triaging",
+      "source": "Knowledge Base/09_Rehab Potential and Triaging.md",
+      "chunks": 11
+    },
+    {
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "chunks": 14
+    },
+    {
+      "title": "Documentation and Prompts",
+      "source": "Knowledge Base/11_Documentation and Prompts.md",
+      "chunks": 9
+    },
+    {
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "chunks": 15
+    },
+    {
+      "title": "Activity Library - Acute Psychiatry",
+      "source": "Knowledge Base/13_Activity Library - Acute Psychiatry.md",
+      "chunks": 7
+    },
+    {
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "chunks": 15
+    },
+    {
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "chunks": 14
+    },
+    {
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "chunks": 16
+    },
+    {
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "chunks": 21
+    },
+    {
+      "title": "Telegram Bot Training Interface",
+      "source": "Knowledge Base/18_Telegram Bot Training Interface.md",
+      "chunks": 9
+    }
+  ],
+  "chunks": [
+    {
+      "id": "00_Second Brain Home-1",
+      "title": "OT Second Brain Home",
+      "source": "Knowledge Base/00_Second Brain Home.md",
+      "content": "# OT Second Brain Home\n\nPurpose:\n\n> Build a training second brain for bots, OT students, and staff learning acute psychiatric OT reasoning, linking MOHO, IRM, activity analysis, rehab potential, environment, documentation, and AI-in-healthcare upskilling.\n\nThis is a training and reasoning knowledge base first, not a direct clinical decision tool."
+    },
+    {
+      "id": "00_Second Brain Home-2",
+      "title": "OT Second Brain Home",
+      "source": "Knowledge Base/00_Second Brain Home.md",
+      "content": "## Core Pages\n\n- 14_OT Process and Clinical Reasoning Workflow: the main workflow from referral to review.\n- 12_Personal Clinical Rules: my non-negotiable reasoning rules.\n- 09_Rehab Potential and Triaging: how I assess change, potential, and pathways.\n- 17_Discharge Destination Triage: matching functional support needs to discharge destinations.\n- 01_Model of Human Occupation: MOHO translated into my practice.\n- 15_Frames of Reference Selection: selecting FORs after MOHO formulation.\n- 07_Therapeutic Use of Self: IRM and my relational style.\n- 03_Assessments: VQ, prompting, time use, cognition, functional observation.\n- 04_Interventions: activity as treatment and graded change.\n- 13_Activity Library - Acute Psychiatry: activities I trust and what they test.\n- 06_Environment: ward, social, institutional, and work environment.\n- 05_Multi-disciplinary: team advocacy and communication.\n- 10_AI in Healthcare and OT Upskilling: AI use for learning, training, and proposals.\n- 16_Bot and Staff Training Design: how to train bots, students, and staff using this second brain.\n- 18_Telegram Bot Training Interface: Telegram interface for auto-response training support.\n- 11_Documentation and Prompts: writing, prompts, and templates.\n- 08_Case Examples: de-identified formulations."
+    },
+    {
+      "id": "00_Second Brain Home-3",
+      "title": "OT Second Brain Home",
+      "source": "Knowledge Base/00_Second Brain Home.md",
+      "content": "## External Resources\n\n- The Intentional Relationship Occupational therapy.pdf (../External%20Resources/The%20Intentional%20Relationship%20Occupational%20therapy.pdf): IRM textbook resource.\n- OTPF4.pdf (../External%20Resources/OTPF4.pdf): occupational therapy practice framework reference.\n- MOHO_Kielhofner's_Model_of_Human_Occupation_Theory_and_Renee_R_Taylor (1).pdf (../External%20Resources/MOHO_Kielhofner's_Model_of_Human_Occupation_Theory_and_Renee_R_Taylor%20(1).pdf): MOHO textbook resource.\n- Chap 6 - MOHO.pdf (../External%20Resources/Chap%206%20-%20MOHO.pdf): MOHO chapter resource.\n- Chap 12 - Applied Behavioural Frames.pdf (../External%20Resources/Chap%2012%20-%20Applied%20Behavioural%20Frames.pdf): behavioural FOR resource.\n- Chap 13 - Cognitive Behavioural Frames.pdf (../External%20Resources/Chap%2013%20-%20Cognitive%20Behavioural%20Frames.pdf): cognitive behavioural FOR resource.\n- Chap 14 - Social Cognition and Cognitive behavioural FOR.pdf (../External%20Resources/Chap%2014%20-%20Social%20Cognition%20and%20Cognitive%20behavioural%20FOR.pdf): social cognition and CBT FOR resource."
+    },
+    {
+      "id": "00_Second Brain Home-4",
+      "title": "OT Second Brain Home",
+      "source": "Knowledge Base/00_Second Brain Home.md",
+      "content": "## Reasoning Pipeline\n\n1. Follow the OT process.\n2. Use MOHO to formulate occupational problems and contributing factors.\n3. Select frames of reference to target specific contributing factors.\n4. Choose activities and therapeutic use of self through 04_Interventions and 07_Therapeutic Use of Self.\n5. Review change using 03_Assessments, especially participation, prompting level, VQ indicators, and generalisation.\n6. Match support needs to discharge destinations and state what remains uncertain."
+    },
+    {
+      "id": "00_Second Brain Home-5",
+      "title": "OT Second Brain Home",
+      "source": "Knowledge Base/00_Second Brain Home.md",
+      "content": "## Training Use\n\nUse this vault to train:\n\n- Bots that scaffold OT reasoning without replacing clinician judgment.\n- OT students learning acute psychiatric OT formulation.\n- Junior staff learning how to move from observation to MOHO formulation to FOR selection.\n- Multi-disciplinary staff and community partners learning why activity, environment, and identity matter.\n\nTraining rule:\n\n> The bot or learner must show reasoning, uncertainty, and alternatives. It should not jump from diagnosis to intervention."
+    },
+    {
+      "id": "00_Second Brain Home-6",
+      "title": "OT Second Brain Home",
+      "source": "Knowledge Base/00_Second Brain Home.md",
+      "content": "## My Central Thesis\n\nRehab potential is often not seen until the right conditions are created.\n\nPotential emerges through:\n\n- Activity.\n- Therapeutic relationship.\n- Environmental fit.\n- Grading.\n- Time.\n- Reflection.\n- Opportunities to participate."
+    },
+    {
+      "id": "00_Second Brain Home-7",
+      "title": "OT Second Brain Home",
+      "source": "Knowledge Base/00_Second Brain Home.md",
+      "content": "## Fast Questions Before Any Conclusion\n\n- What did the person actually do?\n- What changed across time?\n- What support was required?\n- Was the activity meaningful or dignified?\n- Was the social environment empowering or restrictive?\n- Was the ward environment suppressing capacity?\n- Was refusal interpreted too quickly?\n- Was violence, rejection, or poor self-care mistaken as poor potential?\n- Did we test across activity, person, and environment?\n- Which MOHO domain is the main problem area?\n- Which frame of reference best targets the contributing factor?"
+    },
+    {
+      "id": "00_Second Brain Home-8",
+      "title": "OT Second Brain Home",
+      "source": "Knowledge Base/00_Second Brain Home.md",
+      "content": "## Tags To Use\n\n- #MOHO\n- #IRM\n- #rehab-potential\n- #volition\n- #habituation\n- #performance-capacity\n- #environment\n- #activity-analysis\n- #acute-psychiatry\n- #AI-healthcare\n- #documentation\n- #OT-process\n- #frames-of-reference\n- #bot-training\n- #staff-training\n- #student-learning"
+    },
+    {
+      "id": "01_Model of Human Occupation-1",
+      "title": "Model of Human Occupation",
+      "source": "Knowledge Base/01_Model of Human Occupation.md",
+      "content": "# Model of Human Occupation\n\nCore link: my clinical rules are built on MOHO, but tuned for acute psychiatry in Singapore.\n\nResources:\n\n- MOHO_Kielhofner's_Model_of_Human_Occupation_Theory_and_Renee_R_Taylor (1).pdf (../External%20Resources/MOHO_Kielhofner's_Model_of_Human_Occupation_Theory_and_Renee_R_Taylor%20(1).pdf).\n- Chap 6 - MOHO.pdf (../External%20Resources/Chap%206%20-%20MOHO.pdf).\n\nWorkflow link: 14_OT Process and Clinical Reasoning Workflow uses MOHO as the main formulation model before selecting frames of reference."
+    },
+    {
+      "id": "01_Model of Human Occupation-2",
+      "title": "Model of Human Occupation",
+      "source": "Knowledge Base/01_Model of Human Occupation.md",
+      "content": "## My MOHO Lens\n\nMOHO is useful because it helps me avoid reducing clients to symptoms, compliance, or diagnosis. It lets me ask:\n\n- What occupational forms are available?\n- What routines have been disrupted or over-institutionalised?\n- What identity is the client protecting, losing, or trying to rebuild?\n- What environmental supports or restrictions are shaping participation?\n- What performance support is needed for the person to do the activity?\n\nMy stance:\n\n> Rehab potential is not a fixed trait. It is often elicited through the right activity, relationship, environment, grading, and time."
+    },
+    {
+      "id": "01_Model of Human Occupation-3",
+      "title": "Model of Human Occupation",
+      "source": "Knowledge Base/01_Model of Human Occupation.md",
+      "content": "## MOHO As Formulation Engine\n\nIn my second brain, MOHO is not the intervention frame by itself. MOHO is the formulation engine.\n\nUse MOHO to identify:\n\n- Occupational problem: what participation, routine, role, or community function is affected?\n- Volitional contributors: interest, values, personal causation, drive to action.\n- Habituation contributors: disrupted roles, habits, routines, ward-shaped passivity.\n- Dimensions of doing: what is observed in occupational participation, occupational performance, and occupational skills.\n- Performance capacity contributors: underlying body and mental functions such as cognition, neuromuscular function, sensory processing, emotional regulation, endurance, pain, physical health, and social cognition.\n- Environmental contributors: social, institutional, occupational, financial, housing, service, stigma.\n\nThen select the frame of reference that targets the contributor:\n\n- Behavioural FOR for participation patterns shaped by reinforcement, avoidance, or environmental contingencies.\n- Cognitive behavioural FOR for thoughts, beliefs, avoidance, emotional regulation, and behavioural experiments.\n- Social cognition FOR for interpreting social cues, perspective-taking, attribution, and social problem-solving.\n- Rehabilitative/compensatory approaches for enduring performance limits or environmental support needs.\n- IRM for the therapeutic relationship and interpersonal events that shape engagement.\n\nRelated: 15_Frames of Reference Selection."
+    },
+    {
+      "id": "01_Model of Human Occupation-4",
+      "title": "Model of Human Occupation",
+      "source": "Knowledge Base/01_Model of Human Occupation.md",
+      "content": "## Volition\n\nFor my practice, volition is not what the client says they want. Volition is the drive to action, shown through participation in everyday life.\n\nObservable markers:\n\n- Initiative toward a task, person, object, or routine.\n- Effort despite low mood, psychosis, anxiety, or institutional restrictions.\n- Interest shown through gaze, proximity, questions, handling of materials, or rejection with an alternative preference.\n- Maintenance of participation when assistance is reduced.\n- Willingness to try again after failure, frustration, or uncertainty.\n\nImportant distinction:\n\n- Motivation: what people say they want to do.\n- Volition: what people move toward, attempt, repeat, tolerate, or protect through action.\n\nRelated notes: VQ, volition-based interventions, poor motivation rule."
+    },
+    {
+      "id": "01_Model of Human Occupation-5",
+      "title": "Model of Human Occupation",
+      "source": "Knowledge Base/01_Model of Human Occupation.md",
+      "content": "## Habituation\n\nI look at routine early because how a person spends time is a reflection of who they are, what the environment allows, and what the illness or institution has shaped.\n\nAssess:\n\n- Daily sequence of self-care, sleep, productivity, and leisure.\n- Ward routines versus pre-admission routines.\n- Roles that are missing, threatened, or over-replaced by \"patient\" identity.\n- Whether routines are self-initiated, prompted, avoided, or unavailable.\n- Quality of time use, not only amount of time use.\n\nUseful tool:\n\n- Time-use wheel with four colours: self-care, sleep, productivity, leisure.\n- Compare pre-admission and current time use before exploring quality.\n\nRelated notes: ward routines, time-use wheel."
+    },
+    {
+      "id": "01_Model of Human Occupation-6",
+      "title": "Model of Human Occupation",
+      "source": "Knowledge Base/01_Model of Human Occupation.md",
+      "content": "## Performance Capacity\n\nPerformance capacity is not the same thing as performance.\n\nPerformance capacity captures underlying body and mental functions. It should be assessed through:\n\n- Bottom-up assessment such as MoCA, ACLS, BACS, physical screening, sensory observation, or medical/functional information.\n- Interpretation from observed dimensions of doing when formal testing is not enough or not feasible.\n\nDo not put motor skills, process skills, and social interaction skills directly under performance capacity. Those are observed dimensions of doing. They may point toward an underlying performance capacity issue, but they are not the same level of reasoning.\n\nExamples:\n\n- Observed doing: repeats the same ineffective step and cannot notice task quality.\n- Possible performance capacity inference: attention, working memory, executive function, or error awareness difficulty.\n- Observed doing: walks slowly and avoids standing tasks.\n- Possible performance capacity inference: endurance, pain, balance, medication side effects, or frailty.\n- Observed doing: misreads peer intention during mahjong.\n- Possible performance capacity inference: social cognition, suspiciousness, emotional regulation, or psychotic interpretation.\n\nRelated notes: 03_Assessments#Dimensions Of Doing Versus Performance Capacity, three-session trial."
+    },
+    {
+      "id": "01_Model of Human Occupation-7",
+      "title": "Model of Human Occupation",
+      "source": "Knowledge Base/01_Model of Human Occupation.md",
+      "content": "## Dimensions Of Doing\n\nDimensions of doing are the observable levels of occupation.\n\nUse them to describe what the person does:\n\n- Occupational participation: involvement in life situations and roles, such as ward routine, work, social participation, community living, leisure, and self-care.\n- Occupational performance: carrying out a specific occupational form or task, such as meal preparation, showering, mahjong, or magic activity.\n- Occupational skills: observable motor, process, and social interaction skills used during performance.\n\nThen ask:\n\n> What does this observed doing suggest about volition, habituation, environment, or performance capacity?\n\nThis protects the formulation from jumping too quickly from \"poor task performance\" to \"poor body function\"."
+    },
+    {
+      "id": "01_Model of Human Occupation-8",
+      "title": "Model of Human Occupation",
+      "source": "Knowledge Base/01_Model of Human Occupation.md",
+      "content": "## Prompting And Support Required\n\nPerformance is not \"can\" or \"cannot\". I assess what kind of assistance is needed during doing.\n\nPrompting hierarchy:\n\n1. Encourage.\n2. General questioning prompt.\n3. General prompt.\n4. Specific prompt.\n5. Gesture.\n6. Demonstrate.\n7. Ask client to try again.\n\nClinical interpretation:\n\n- If performance improves with encouragement, volition or confidence may be the barrier.\n- If performance improves with specific prompts, attention or task understanding may be the barrier.\n- If performance requires repeated demonstration, cognitive or motor learning support may be needed.\n- If performance changes across people or environments, the barrier may be relational or environmental fit.\n\nRelated notes: prompting hierarchy, 03_Assessments#Dimensions Of Doing Versus Performance Capacity, three-session trial."
+    },
+    {
+      "id": "01_Model of Human Occupation-9",
+      "title": "Model of Human Occupation",
+      "source": "Knowledge Base/01_Model of Human Occupation.md",
+      "content": "## Environment\n\nThe environment is not a background variable. In acute psychiatry, it may be the main intervention target.\n\nMost important environmental factors:\n\n- Social environment: staff beliefs, family expectations, peer influence, therapist relationship.\n- Occupational environment: whether meaningful occupational forms are available and accessible.\n- Institutional environment: locked doors, risk restrictions, fixed routines, limited autonomy.\n- Community environment: housing, finances, stigma, services, job opportunities.\n\nMy key MOHO insight:\n\n> Occupational forms are environmental factors. The availability, safety, familiarity, and dignity of activities shape what clients can become.\n\nRelated notes: 06_Environment, activity as treatment."
+    },
+    {
+      "id": "01_Model of Human Occupation-10",
+      "title": "Model of Human Occupation",
+      "source": "Knowledge Base/01_Model of Human Occupation.md",
+      "content": "## Occupational Identity and Adaptation\n\nThe textbook language of occupational competence, occupational identity, and occupational adaptation can feel abstract in acute settings. I use it more practically:\n\n- What roles did this person have before admission?\n- What identity is still visible through interest, pride, refusal, humour, aggression, or routine?\n- What current activities preserve adult dignity?\n- What can the person contribute to their own goals and people around them?\n- What does community participation look like at this life stage?\n\nI use CHIME as a recovery benchmark and see it as compatible with MOHO:\n\n- Connectedness: social environment and roles.\n- Hope: volition and belief in capacity.\n- Identity: occupational identity.\n- Meaning: valued occupations.\n- Empowerment: autonomy, choice, and accessible occupational forms.\n\nRelated notes: 08_Case Examples, recovery."
+    },
+    {
+      "id": "02_Diagnoses-1",
+      "title": "Diagnoses Through An OT Lens",
+      "source": "Knowledge Base/02_Diagnoses.md",
+      "content": "# Diagnoses Through An OT Lens\n\nThis page keeps diagnosis secondary to occupational performance. Diagnosis informs hypotheses, but does not replace observation.\n\nCore links: 01_Model of Human Occupation, 03_Assessments, 09_Rehab Potential and Triaging."
+    },
+    {
+      "id": "02_Diagnoses-2",
+      "title": "Diagnoses Through An OT Lens",
+      "source": "Knowledge Base/02_Diagnoses.md",
+      "content": "## Schizophrenia Spectrum\n\nCommon occupational patterns:\n\n- Reduced initiation and participation.\n- Disrupted routines.\n- Reduced social reciprocity.\n- Blunted affect, alogia, anhedonia, and avolition.\n- Poor self-care that may reflect symptoms, cognition, institutionalisation, lack of meaning, or environmental fit.\n- Difficulty generalising performance across activity, person, or environment.\n\nMy reasoning:\n\n- Positive symptoms often improve with medication.\n- Negative symptoms are harder to differentiate and should not be assumed from passivity alone.\n- I involve the client in a variety of tasks and understand occupational history before concluding negative symptoms.\n- Negative symptoms are usually not in isolation; look for a cluster such as blunted affect, anhedonia, alogia, and reduced initiation across tasks.\n\nAssessment questions:\n\n- Does the person show any interest when the occupational form changes?\n- Does participation improve with a safer social environment?\n- Does performance improve with prompts, demonstration, or repetition?\n- Does performance maintain when assistance is reduced?\n- Does the person generalise learning to another activity or person?\n\nRelated: 03_Assessments#Volitional Questionnaire VQ, 13_Activity Library - Acute Psychiatry#Simple Craft Magic."
+    },
+    {
+      "id": "02_Diagnoses-3",
+      "title": "Diagnoses Through An OT Lens",
+      "source": "Knowledge Base/02_Diagnoses.md",
+      "content": "## Depression\n\nOccupational patterns to watch:\n\n- Loss of routine.\n- Low energy and reduced initiation.\n- Statements such as \"I am useless.\"\n- Reduced participation in roles that previously carried identity.\n- Avoidance of activities that expose perceived failure.\n\nClinical distinction:\n\n- Low mood is a state in the day.\n- Loss of occupational identity is seen by comparing occupational history with current time use.\n\nIntervention direction:\n\n- Begin with achievable activity that protects dignity.\n- Use activity completion and reflection to challenge \"useless\" identity.\n- Link task performance to role, contribution, and future routine.\n\nRelated: 04_Interventions#Reflection After Doing, 11_Documentation and Prompts#Documentation Phrases."
+    },
+    {
+      "id": "02_Diagnoses-4",
+      "title": "Diagnoses Through An OT Lens",
+      "source": "Knowledge Base/02_Diagnoses.md",
+      "content": "## Mood Disorders With Elevated Mood\n\nFunctional risks:\n\n- Overestimation of capacity.\n- Poor safety awareness.\n- Impulsive spending or unrealistic vocational plans.\n- Reduced sleep and disrupted routines.\n- Interpersonal conflict due to speed, irritability, or reduced inhibition.\n\nAssessment focus:\n\n- Sequencing, money management, safety, pacing, and insight into performance consequences.\n- Use tasks such as 13_Activity Library - Acute Psychiatry#Meal Preparation when clinically appropriate."
+    },
+    {
+      "id": "02_Diagnoses-5",
+      "title": "Diagnoses Through An OT Lens",
+      "source": "Knowledge Base/02_Diagnoses.md",
+      "content": "## Anxiety\n\nOccupational pattern:\n\n- Task avoidance plus emotional dysregulation despite indications of intact cognition.\n- Performance may vary sharply between tasks, people, and environments.\n\nReasoning:\n\n- Avoidance is not automatically incapacity.\n- Provide just-right challenge, predictable therapist presence, and graded exposure through meaningful activity.\n\nRelated: 07_Therapeutic Use of Self#Showing Up Without Immediate Demand."
+    },
+    {
+      "id": "02_Diagnoses-6",
+      "title": "Diagnoses Through An OT Lens",
+      "source": "Knowledge Base/02_Diagnoses.md",
+      "content": "## Aggression and Irritability\n\nAggression may be understood occupationally as protective behaviour in a perceived unsafe environment, especially when identity, dignity, autonomy, or status feels threatened.\n\nThis does not excuse harm. It gives a mechanism to intervene on.\n\nAssess:\n\n- What identity is being protected?\n- What environment is perceived as unsafe?\n- What staff behaviour escalates or preserves dignity?\n- Does aggression reduce when choice, respect, timing, or activity fit improves?\n\nRelated: 06_Environment#Aggression As Environmental Fit, 13_Activity Library - Acute Psychiatry#Sleight-of-Hand Magic."
+    },
+    {
+      "id": "02_Diagnoses-7",
+      "title": "Diagnoses Through An OT Lens",
+      "source": "Knowledge Base/02_Diagnoses.md",
+      "content": "## Cognitive Impairment, Dementia, and Diagnostic Overshadowing\n\nDo not attribute everything to psychiatric symptoms.\n\nLook for:\n\n- Inability to notice task quality.\n- Repeated requests for instructions.\n- Dependence on sample or model.\n- Trial and error without planning.\n- Poor retention across repeated sessions.\n- Poor generalisation despite appropriate grading.\n\nUse:\n\n- MoCA.\n- ACLS.\n- BACS when relevant.\n- Functional observation across tasks.\n\nRelated: 03_Assessments#Cognitive And Functional Assessment, 09_Rehab Potential and Triaging#Red Flags For Limited Rehab Potential."
+    },
+    {
+      "id": "03_Assessments-1",
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "content": "# Assessments\n\nCore stance:\n\n> Assessment is not only to label capacity. Assessment is also an intervention that creates the conditions for capacity to emerge.\n\nRelated notes: 14_OT Process and Clinical Reasoning Workflow, 01_Model of Human Occupation, 09_Rehab Potential and Triaging, 11_Documentation and Prompts."
+    },
+    {
+      "id": "03_Assessments-2",
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "content": "## First Contact Flow\n\nBefore direct engagement:\n\n- Ask nurses about activity level and ward routine participation.\n- Observe from a distance, especially near mealtimes.\n- Note proximity to others, gaze, initiation, movement, affect, and spontaneous engagement with occupational forms.\n\nDuring engagement:\n\n- Use preferred name.\n- Speak at eye level.\n- Use language that feels qin qie, respectful, and concrete.\n- Start with conversation, then activity.\n- Bring the assessment or tool into doing rather than relying only on interview."
+    },
+    {
+      "id": "03_Assessments-3",
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "content": "## What I Look At First\n\n1. Routine: how they spend time reflects identity, environment, and illness impact.\n2. Goals: what gap exists between current and desired life.\n3. Functional performance: what they actually do in task.\n4. Support required: what assistance changes performance.\n5. Environment: whether the setting allows the person to show capacity.\n\nRisk matters, but I avoid making it the first lens unless immediate safety requires it. In the right environment, people can thrive and do good."
+    },
+    {
+      "id": "03_Assessments-4",
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "content": "## Time Use Wheel\n\nUse four colours:\n\n- Self-care.\n- Sleep.\n- Productivity.\n- Leisure.\n\nCompare:\n\n- Pre-admission time use.\n- Current ward time use.\n- Desired time use.\n\nThen explore quality:\n\n- Was the time meaningful?\n- Was it chosen?\n- Was it socially connected?\n- Did it reflect previous roles?\n- Was it accessible in the current environment?\n\nI avoid OQ with clients who may find it too intimidating."
+    },
+    {
+      "id": "03_Assessments-5",
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "content": "## Volitional Questionnaire VQ\n\nUse VQ to detect small changes in volition and participation, especially in passive, catatonic, withdrawn, or long-stay-risk clients.\n\nClinically meaningful changes:\n\n- Showing interest.\n- Orienting toward activity.\n- Handling materials.\n- Sustaining effort.\n- Participating with less assistance.\n- Maintaining VQ level as assistance is weaned.\n- Rejecting one option while expressing another preference.\n\nUse VQ as evidence when advocating for more time or community-oriented placement.\n\nRelated: 09_Rehab Potential and Triaging#Minimum Evidence For Rehab Potential."
+    },
+    {
+      "id": "03_Assessments-6",
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "content": "## Prompting Hierarchy\n\nWhen the person is ineffective in performance:\n\n1. Encourage.\n2. General questioning prompt.\n3. General prompt.\n4. Specific prompt.\n5. Gesture.\n6. Demonstrate.\n7. Ask them to try again.\n\nWhen to move levels:\n\n- Encourage to general questioning: repeated ineffective performance.\n- General to specific: unsure what to attend to.\n- Specific to demonstration: does not initiate, or performs a different action after specific prompts.\n\nMy belief:\n\n> Demonstration does not necessarily reduce autonomy. It can help the person complete a task of interest and experience success."
+    },
+    {
+      "id": "03_Assessments-7",
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "content": "## Cognitive And Functional Assessment\n\nFormal tools:\n\n- MoCA.\n- ACLS.\n- BACS when relevant.\n\nObservation is equally important in psychiatric settings. I assess motor, process, social, psychological, and physical demands during activity."
+    },
+    {
+      "id": "03_Assessments-8",
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "content": "## Cognitive Screening To Functional Assessment Workflow\n\nCurrent workflow:\n\n1. Complete initial assessment.\n2. If there are signs of cognitive deficit, use cognitive or functional-cognitive tools such as ACLS or MoCA.\n3. Use the score to generate hypotheses about performance capacity and learning support needs.\n4. Complete functional assessment to relate the score to actual occupational performance.\n5. Choose functional assessment tasks based on the likely discharge destination and required roles/routines.\n\nACLS is useful because it gives a gauge of learning ability. This should be checked during functional assessment by observing:\n\n- What prompting level is required.\n- Whether the person learns through errorless learning, demonstration, repetition, or reflection.\n- Whether learning is retained across sessions.\n- Whether learning generalises to another task, person, or environment.\n- Whether the task support needs fit the intended discharge destination.\n\nMoCA is useful as a cognitive screen, but the score should not stand alone. It should be translated into functional implications:\n\n- What does the score suggest about attention, memory, executive function, visuospatial ability, or orientation?\n- Which task demands may be affected?\n- What needs to be observed during functional assessment?\n- What environmental or compensatory support may be required?\n\nTeaching rule:\n\n> Cognitive scores guide hypotheses. Functional assessment tests what the score means for real discharge tasks."
+    },
+    {
+      "id": "03_Assessments-9",
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "content": "## Dimensions Of Doing Versus Performance Capacity\n\nKeep these levels separate.\n\nDimensions of doing are observed during occupation:\n\n- Occupational participation: whether the person participates in ward routine, community roles, work, leisure, self-care, and social life.\n- Occupational performance: how the person carries out a specific task or occupational form.\n- Occupational skills: observable motor, process, and social interaction skills during performance.\n\nPerformance capacity refers to underlying body and mental functions:\n\n- Cognition: attention, memory, executive function, learning, error awareness.\n- Physical/body function: strength, balance, endurance, pain, vision, hearing, neurological signs, medication side effects.\n- Sensory processing and arousal.\n- Emotional regulation.\n- Social cognition and interpretation of others.\n\nHow to assess performance capacity:\n\n- Bottom-up tools: MoCA, ACLS, BACS, physical screening, sensory observation, and relevant medical information.\n- Interpretation from dimensions of doing: observed motor/process/social skill breakdowns can suggest underlying capacity issues, but should be written as inference.\n\nDocumentation distinction:\n\n- Observed fact: \"Client required repeated specific prompts to return attention to the next cooking step.\"\n- Performance capacity inference: \"This may suggest attention, working memory, or executive functioning difficulty; further cognitive/functional assessment is indicated.\""
+    },
+    {
+      "id": "03_Assessments-10",
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "content": "## Problem Statement From Assessment\n\nConvert assessment findings into this structure:\n\n```text\nPatient requires [level of assistance / level of participation] for [occupation] due to [contributing factor].\n```\n\nUse dimensions of doing for the first half:\n\n- What occupation was affected?\n- What level of assistance was required?\n- What level of participation was observed?\n- Which motor, process, or social interaction skills were effective or ineffective?\n\nUse person or environment factors for the second half:\n\n- Performance capacity: OTPF body functions or bottom-up assessment findings.\n- Volition: interest, values, personal causation, drive to action.\n- Habituation: routines, roles, habits.\n- Environment: social, physical, institutional, service, housing, financial, or occupational-form factors.\n\nThis protects students from writing problem statements that are only labels, such as \"poor motivation\" or \"poor rehab potential\".\n\nFailure patterns:\n\n- Attention: cannot notice task quality.\n- Memory: repeatedly requests instructions or keeps referring to sample.\n- Executive function: trial and error without planning.\n- Anxiety: avoidance and emotional dysregulation despite intact cognition; varies between tasks.\n- Negative symptoms: avoidance and blunted emotion across tasks, including simple ones.\n- Poor environmental fit: performance changes when environment, person, or activity demand changes."
+    },
+    {
+      "id": "03_Assessments-11",
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "content": "## Learning, Retention, and Generalisation\n\nTest learning:\n\n- Repeat the same task in another session to assess retention.\n- Use another task requiring similar skills to assess generalisation.\n- Change space, food, responsibility, or social partner without changing the core task demand too drastically.\n\nExamples:\n\n- Do similar cooking in a different space.\n- Change the food prepared.\n- Give responsibility for cleaning up.\n- Move from ward task to mock-up flat.\n- Involve another staff or peer.\n\nWhen ACLS suggests learning limitations, functional assessment should explicitly test:\n\n- Can the person learn through trial and error, or do they need errorless learning?\n- Can they benefit from reflection, or does reflection increase confusion/distress?\n- Can they use cues or environmental supports?\n- Can they repeat the task after delay?\n- Can they transfer the skill to a discharge-relevant task?"
+    },
+    {
+      "id": "03_Assessments-12",
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "content": "## Assessment Is Good Enough When\n\n- Baseline performance is observed.\n- Support required is clear.\n- At least one meaningful occupational form has been tried.\n- There is evidence of change or no change across time.\n- Environmental and social factors have been considered.\n- The next pathway can be justified without pretending certainty."
+    },
+    {
+      "id": "03_Assessments-13",
+      "title": "Assessments",
+      "source": "Knowledge Base/03_Assessments.md",
+      "content": "## Assessment To Formulation Bridge\n\nAfter assessment, translate observations into MOHO problem areas:\n\n- Volition: Is the main issue interest, values, confidence, personal causation, or drive to action?\n- Habituation: Is the main issue disrupted routine, role loss, institutional routine, or absence of meaningful time use?\n- Dimensions of doing: what is observed at participation, task performance, and motor/process/social interaction skill level?\n- Performance capacity: what underlying cognitive, physical, sensory, emotional regulation, or social cognition factor may explain the observed doing?\n- Environment: Is the main issue ward restriction, staff beliefs, family expectations, finances, housing, stigma, or lack of occupational forms?\n\nThen decide whether the next intervention should target:\n\n- The person.\n- The activity.\n- The social environment.\n- The institutional environment.\n- The community pathway.\n\nThis bridge is where 15_Frames of Reference Selection begins."
+    },
+    {
+      "id": "04_Interventions-1",
+      "title": "Interventions",
+      "source": "Knowledge Base/04_Interventions.md",
+      "content": "# Interventions\n\nCore belief:\n\n> OT leverages the therapeutic effect of activities to drive change, and participation in activities is also the end goal.\n\nWe go beyond talking and making clients feel good. We help clients do good: to act, participate, rebuild routine, and shape identity.\n\nRelated notes: 14_OT Process and Clinical Reasoning Workflow, 15_Frames of Reference Selection, 13_Activity Library - Acute Psychiatry, 07_Therapeutic Use of Self, 01_Model of Human Occupation."
+    },
+    {
+      "id": "04_Interventions-2",
+      "title": "Interventions",
+      "source": "Knowledge Base/04_Interventions.md",
+      "content": "## From Formulation To Intervention\n\nMy intervention selection logic:\n\n1. Identify the occupational problem through the OT process.\n2. Formulate the problem using MOHO.\n3. Identify the contributing factor.\n4. Select the frame of reference that targets that factor.\n5. Choose the activity, grading, environment, and therapeutic mode.\n6. Review change in participation, prompting level, VQ, and generalisation.\n\nExample:\n\n- Problem: poor ward participation and ADL refusal.\n- MOHO formulation: habituation disrupted, volition low, environment perceived as unsafe.\n- Contributing factor: avoidance and protective behaviour maintained by ward routine and staff demand style.\n- FOR: applied behavioural plus IRM.\n- Intervention: graded shower routine, dignity-preserving staff approach, reinforcement through meaningful routine, reflection after doing."
+    },
+    {
+      "id": "04_Interventions-3",
+      "title": "Interventions",
+      "source": "Knowledge Base/04_Interventions.md",
+      "content": "## Activity As Treatment\n\nAn activity is therapeutic when it is selected and graded based on the client's needs, values, routines, roles, performance capacities, and environment.\n\nIt is not therapeutic just because the client is occupied.\n\nAsk:\n\n- What does this activity test?\n- What does this activity train?\n- What identity does this activity preserve or threaten?\n- What social role does it create between therapist and client?\n- What VQ change can this activity reveal?\n- What discharge or community inference can be made from this activity?"
+    },
+    {
+      "id": "04_Interventions-4",
+      "title": "Interventions",
+      "source": "Knowledge Base/04_Interventions.md",
+      "content": "## Volition-Based Interventions\n\nFor passive, withdrawn, catatonic, or low-initiation clients:\n\n- Start with interest or likely interest.\n- Use simple, concrete occupational forms.\n- Grade down to the smallest successful step.\n- Avoid early failure.\n- Encourage strongly when participation occurs.\n- Stop before it becomes overwhelming.\n- Tell the person you will come back.\n- Keep showing up without immediate expectation.\n\nUseful starting activities:\n\n- 13_Activity Library - Acute Psychiatry#Simple Craft Magic.\n- Simple tabletop tasks.\n- Familiar games such as mahjong when socially and clinically appropriate.\n- Sensory strategies for very low movement or catatonic presentations."
+    },
+    {
+      "id": "04_Interventions-5",
+      "title": "Interventions",
+      "source": "Knowledge Base/04_Interventions.md",
+      "content": "## Reflection After Doing\n\nA good psychiatric OT session should include:\n\n- The patient doing an activity.\n- Reflection on the experience.\n- Link back to habit, volition, role, identity, or environment.\n\nA weak session is one where we only talk without shifting habit, volition, participation, or performance.\n\nReflection prompts:\n\n- What was easier than expected?\n- What was difficult?\n- What helped you continue?\n- What does this tell us about what you can do outside the ward?\n- What support would make this possible in the community?"
+    },
+    {
+      "id": "04_Interventions-6",
+      "title": "Interventions",
+      "source": "Knowledge Base/04_Interventions.md",
+      "content": "## Just-Right Challenge\n\nJust-right challenge means the task is achievable enough to avoid early failure, but meaningful enough to reveal performance, participation, or identity.\n\nChange one demand at a time:\n\n- Space.\n- Materials.\n- Social partner.\n- Number of steps.\n- Time pressure.\n- Responsibility.\n- Novelty.\n- Need for help-seeking.\n- Need for money handling or safety awareness."
+    },
+    {
+      "id": "04_Interventions-7",
+      "title": "Interventions",
+      "source": "Knowledge Base/04_Interventions.md",
+      "content": "## Discharge Readiness Interventions\n\nUse real-world or close-to-real-world activities:\n\n- 13_Activity Library - Acute Psychiatry#Meal Preparation.\n- Mock-up flat tasks.\n- Money management during ingredient purchase.\n- Cleaning up after self.\n- Sequencing a full routine.\n- Safety awareness in kitchen or ADL task.\n- Involving other staff to check transfer beyond therapist relationship."
+    },
+    {
+      "id": "04_Interventions-8",
+      "title": "Interventions",
+      "source": "Knowledge Base/04_Interventions.md",
+      "content": "## Vocational and Job Support Reasoning\n\nFrom outpatient rehab experience, work support depends on social and occupational environment, not only worker traits.\n\nAssess:\n\n- Worker identity and previous roles.\n- Tolerance for feedback.\n- Social reciprocity.\n- Stamina and routine.\n- Executive function.\n- Transportation and finances.\n- Workplace attitudes.\n- Supervisor support.\n- Whether job demands can be shaped without stripping dignity.\n\nRelated: 06_Environment#Work Environment, 09_Rehab Potential and Triaging."
+    },
+    {
+      "id": "05_Multi-disciplinary-1",
+      "title": "Multi-Disciplinary Work",
+      "source": "Knowledge Base/05_Multi-disciplinary.md",
+      "content": "# Multi-Disciplinary Work\n\nCore message to team:\n\n> Before concluding poor rehab potential, show what was tried across activities, therapeutic approaches, people, and environments.\n\nRelated notes: 09_Rehab Potential and Triaging, 17_Discharge Destination Triage, 11_Documentation and Prompts, 06_Environment."
+    },
+    {
+      "id": "05_Multi-disciplinary-2",
+      "title": "Multi-Disciplinary Work",
+      "source": "Knowledge Base/05_Multi-disciplinary.md",
+      "content": "## What OT Contributes\n\nOT contributes more than activity engagement.\n\nWe:\n\n- Understand the client's needs.\n- Match activity type and demand to those needs.\n- Use doing to assess and drive change.\n- Shape routine, identity, participation, and environmental fit.\n- Identify assistance required rather than only can/cannot.\n- Advocate when clients cannot speak for themselves."
+    },
+    {
+      "id": "05_Multi-disciplinary-3",
+      "title": "Multi-Disciplinary Work",
+      "source": "Knowledge Base/05_Multi-disciplinary.md",
+      "content": "## Buying Time From The Team\n\nWhen time is needed, frame the request in system terms:\n\n- Not optimising the person may increase readmission risk.\n- Premature placement may waste scarce nursing home resources.\n- A short OT trial can clarify whether performance changes with activity, prompts, people, or environment.\n- Objective VQ or participation change can guide the next pathway.\n\nUseful team phrase:\n\n> I am not asking the team to assume community potential. I am asking for time to test whether change emerges across activity, support, and environment before we close that pathway."
+    },
+    {
+      "id": "05_Multi-disciplinary-4",
+      "title": "Multi-Disciplinary Work",
+      "source": "Knowledge Base/05_Multi-disciplinary.md",
+      "content": "## Evidence That Persuades\n\nObjective data:\n\n- VQ change.\n- Maintenance of VQ level as assistance is reduced.\n- Prompting level required.\n- Change in participation across sessions.\n- Generalisation to another activity, person, or environment.\n\nStories that persuade:\n\n- A patient who rejected activities but showed interest when the activity form changed.\n- A passive client who initiated after repeated low-demand contact.\n- A patient whose aggression reduced when dignity, autonomy, or occupational role was preserved.\n- A client who performed better outside the ward or with a different social environment."
+    },
+    {
+      "id": "05_Multi-disciplinary-5",
+      "title": "Multi-Disciplinary Work",
+      "source": "Knowledge Base/05_Multi-disciplinary.md",
+      "content": "## Discharge Destination Discussion\n\nWhen discussing discharge destination, separate:\n\n- What the client can do now.\n- What changed with OT support.\n- What support is still required.\n- Whether support needs are short-term, step-down, residential, centre-based, home-based, or long-term care.\n- Whether the client can access voluntary/community services.\n- Whether housing, finances, family, or legal/social issues are the main barrier.\n\nUse 17_Discharge Destination Triage to structure the conversation."
+    },
+    {
+      "id": "05_Multi-disciplinary-6",
+      "title": "Multi-Disciplinary Work",
+      "source": "Knowledge Base/05_Multi-disciplinary.md",
+      "content": "## When The Team Is Pessimistic\n\nAsk:\n\n- Have we tried more than one occupational form?\n- Have we tried more than one therapeutic approach?\n- Have we tried different staff or social partners?\n- Have we observed performance outside the current ward environment?\n- Have we distinguished refusal from inability?\n- Have we documented change over time?"
+    },
+    {
+      "id": "05_Multi-disciplinary-7",
+      "title": "Multi-Disciplinary Work",
+      "source": "Knowledge Base/05_Multi-disciplinary.md",
+      "content": "## When I May Be Too Optimistic\n\nCheck:\n\n- Is change transferable beyond my relationship with the client?\n- Are institutional limitations real constraints?\n- Are there competing priorities such as safety, bed pressure, family refusal, or service criteria?\n- Has there been no progress across activities, people, and environments?\n- Am I asking for more time without a clear testable plan?\n\nRelated: 12_Personal Clinical Rules#Optimism Check."
+    },
+    {
+      "id": "06_Environment-1",
+      "title": "Environment",
+      "source": "Knowledge Base/06_Environment.md",
+      "content": "# Environment\n\nCore belief:\n\n> Sometimes the treatment target is not inside the patient. It is the activity, relationship, ward routine, social environment, or institution.\n\nRelated notes: 01_Model of Human Occupation#Environment, 05_Multi-disciplinary, 09_Rehab Potential and Triaging."
+    },
+    {
+      "id": "06_Environment-2",
+      "title": "Environment",
+      "source": "Knowledge Base/06_Environment.md",
+      "content": "## Ward Routines\n\nTherapeutic ward routines:\n\n- Fixed shower time.\n- Fixed meal time.\n- Changing bedsheets.\n- Structured leisure.\n- Unstructured leisure with accessible occupational forms.\n- Opportunities to contribute to ward life safely.\n\nPotentially harmful routines:\n\n- Limited opportunities to leave ward.\n- Restrictions on loose items due to abscondment, choking, or assault risk.\n- Routines that reduce adult identity to passive patienthood.\n- Activity schedules that do not match previous roles or cultural familiarity."
+    },
+    {
+      "id": "06_Environment-3",
+      "title": "Environment",
+      "source": "Knowledge Base/06_Environment.md",
+      "content": "## Occupational Forms\n\nOccupational forms must be available and accessible to drive change.\n\nExamples:\n\n- Games that preserve adult dignity.\n- Cooking or meal preparation.\n- Cleaning or contribution tasks.\n- Magic or craft that evokes curiosity without infantilising.\n- Familiar social activities such as mahjong when appropriate.\n\nIf the ward lacks meaningful occupational forms, poor participation may reflect environmental deprivation rather than poor potential."
+    },
+    {
+      "id": "06_Environment-4",
+      "title": "Environment",
+      "source": "Knowledge Base/06_Environment.md",
+      "content": "## Social Environment\n\nTherapists, nurses, peers, family, and community partners can empower or restrict participation.\n\nEmpowering environment:\n\n- Recognises dignity.\n- Offers meaningful roles.\n- Provides graded support.\n- Notices small change.\n- Allows safe autonomy.\n- Uses activity to understand behaviour.\n\nRestricting environment:\n\n- Treats refusal as final.\n- Treats violence, rejection, or poor self-care as automatic poor potential.\n- Uses instructional style without collaboration.\n- Provides safety through over-restriction.\n- Does not test performance across conditions."
+    },
+    {
+      "id": "06_Environment-5",
+      "title": "Environment",
+      "source": "Knowledge Base/06_Environment.md",
+      "content": "## Aggression As Environmental Fit\n\nAggression may arise from habituation in a perceived unsafe environment. It can become a protective behaviour to preserve identity, autonomy, status, or dignity.\n\nDo not excuse harm. Understand the mechanism.\n\nAsk:\n\n- What felt unsafe?\n- What identity was threatened?\n- What demand was placed?\n- Was the person controlled, disrespected, rushed, exposed, or cornered?\n- Did behaviour change with another staff, setting, timing, or activity?\n\nIntervention implications:\n\n- Reflect after the incident when the person can think.\n- Use silence when deeper processing is needed.\n- Preserve dignity during redirection.\n- Offer responsibility in a safe, bounded way.\n- Use curiosity-based activities such as 13_Activity Library - Acute Psychiatry#Sleight-of-Hand Magic when appropriate."
+    },
+    {
+      "id": "06_Environment-6",
+      "title": "Environment",
+      "source": "Knowledge Base/06_Environment.md",
+      "content": "## Work Environment\n\nIn job support, motivation and performance are shaped by the workplace.\n\nConsider:\n\n- Supervisor expectations.\n- Co-worker attitudes.\n- Task match.\n- Feedback style.\n- Sensory and social demands.\n- Routine predictability.\n- Transport and finances.\n- Stigma.\n\nThe goal is not only to prepare the client for work. It is also to shape the environment so work becomes possible."
+    },
+    {
+      "id": "07_Therapeutic Use of Self-1",
+      "title": "Therapeutic Use of Self",
+      "source": "Knowledge Base/07_Therapeutic Use of Self.md",
+      "content": "# Therapeutic Use of Self\n\nMain reference: The Intentional Relationship Model (IRM) by Renee Taylor.\n\nResource: The Intentional Relationship Occupational therapy.pdf (../External%20Resources/The%20Intentional%20Relationship%20Occupational%20therapy.pdf).\n\nIRM therapeutic modes I use or watch for:\n\n- Advocating.\n- Collaborating.\n- Empathising.\n- Encouraging.\n- Instructing.\n- Problem-solving.\n\nRelated notes: 04_Interventions, 06_Environment, 12_Personal Clinical Rules."
+    },
+    {
+      "id": "07_Therapeutic Use of Self-2",
+      "title": "Therapeutic Use of Self",
+      "source": "Knowledge Base/07_Therapeutic Use of Self.md",
+      "content": "## My Therapeutic Style\n\nI tend to be:\n\n- Playful.\n- Curious.\n- Warm when needed.\n- Persistent without immediate demand.\n- Respectful of dignity and adult identity.\n- Willing to advocate when clients cannot speak for themselves.\n\nI use humour because it is part of my personality, not as a forced technique. I avoid humour when clients are sad or concrete in a way that may make jokes confusing or unsafe, unless rapport is strong."
+    },
+    {
+      "id": "07_Therapeutic Use of Self-3",
+      "title": "Therapeutic Use of Self",
+      "source": "Knowledge Base/07_Therapeutic Use of Self.md",
+      "content": "## Showing Up Without Immediate Demand\n\nFor clients with low motivation, passivity, or anxiety:\n\n- Greet them without expecting participation.\n- Use preferred name.\n- Speak at eye level.\n- Keep showing up.\n- Let response develop over time.\n- Plan in advance and return when you said you would.\n\nThis makes the therapist part of a safer social environment, even within a secure ward."
+    },
+    {
+      "id": "07_Therapeutic Use of Self-4",
+      "title": "Therapeutic Use of Self",
+      "source": "Knowledge Base/07_Therapeutic Use of Self.md",
+      "content": "## Starting Engagement\n\nInstead of overwhelming the client with choices, I often give the easiest entry task first.\n\nSequence:\n\n1. Recognise the person.\n2. Start with interest.\n3. Offer a concrete, low-demand task.\n4. Grade down to success.\n5. Encourage when participation happens.\n6. Stop before overwhelm.\n7. Say I will return."
+    },
+    {
+      "id": "07_Therapeutic Use of Self-5",
+      "title": "Therapeutic Use of Self",
+      "source": "Knowledge Base/07_Therapeutic Use of Self.md",
+      "content": "## Useful Phrases\n\nWhen the client refuses:\n\n> Oh? Any reason for rejecting? Would you like to try this instead?\n\nWhen the client says \"no point\":\n\n> What would have point then?\n\nWhen linking participation to advocacy:\n\n> If I can see how you manage this activity, it helps me advocate for what support or environment may work better for you.\n\nWhen the client needs silence:\n\n> I will give you some time. We do not have to rush this."
+    },
+    {
+      "id": "07_Therapeutic Use of Self-6",
+      "title": "Therapeutic Use of Self",
+      "source": "Knowledge Base/07_Therapeutic Use of Self.md",
+      "content": "## Reflection After Incidents\n\nUse silence and time when the topic is deep or after an incident.\n\nReflective stance:\n\n- Curious rather than blaming.\n- Concrete rather than abstract.\n- Focused on what happened before, during, and after.\n- Connected to dignity, safety, roles, and future participation."
+    },
+    {
+      "id": "07_Therapeutic Use of Self-7",
+      "title": "Therapeutic Use of Self",
+      "source": "Knowledge Base/07_Therapeutic Use of Self.md",
+      "content": "## Junior OT Teaching Points\n\nCommon overuse:\n\n- Instructional mode.\n- Empathising without knowing how to move the session forward.\n\nCommon underuse:\n\n- Problem-solving.\n- Collaboration.\n- Advocacy.\n\nTeaching line:\n\n> Empathy keeps the relationship safe. Collaboration and problem-solving move occupation forward."
+    },
+    {
+      "id": "08_Case Examples-1",
+      "title": "Case Examples",
+      "source": "Knowledge Base/08_Case Examples.md",
+      "content": "# Case Examples\n\nUse this page for de-identified case formulations. Keep facts separate from inference.\n\nRelated notes: 11_Documentation and Prompts#Case Formulation Template, 09_Rehab Potential and Triaging, 13_Activity Library - Acute Psychiatry."
+    },
+    {
+      "id": "08_Case Examples-2",
+      "title": "Case Examples",
+      "source": "Knowledge Base/08_Case Examples.md",
+      "content": "## Case Formulation Template"
+    },
+    {
+      "id": "08_Case Examples-3",
+      "title": "Case Examples",
+      "source": "Knowledge Base/08_Case Examples.md",
+      "content": "### Observed Facts\n\n- Diagnosis/context:\n- Current ward routine:\n- Activity attempted:\n- Prompting level required:\n- VQ/participation change:\n- Safety/risk observations:\n- Environment/person/activity variations tried:"
+    },
+    {
+      "id": "08_Case Examples-4",
+      "title": "Case Examples",
+      "source": "Knowledge Base/08_Case Examples.md",
+      "content": "### Clinical Inference\n\n- Volition:\n- Habituation:\n- Dimensions of doing:\n- Performance capacity:\n- Environment:\n- Identity/dignity:\n- Rehab potential:"
+    },
+    {
+      "id": "08_Case Examples-5",
+      "title": "Case Examples",
+      "source": "Knowledge Base/08_Case Examples.md",
+      "content": "### Plan\n\n- Next activity:\n- Next environmental change:\n- Next person/social condition to test:\n- Documentation point:\n- Team advocacy point:"
+    },
+    {
+      "id": "08_Case Examples-6",
+      "title": "Case Examples",
+      "source": "Knowledge Base/08_Case Examples.md",
+      "content": "## Long-Stay Passive Patient In Corner\n\nInitial formulation:\n\n- Do not assume no rehab potential from passivity.\n- Explore whether participation is limited by negative symptoms, institutional learned helplessness, poor occupational form, fear/anxiety, cognition, or loss of identity.\n\nFirst 72 hours:\n\n- Ask nurses about routine and mealtime behaviour.\n- Observe from distance.\n- Greet without expectation.\n- Use preferred name and eye-level contact.\n- Offer a low-demand tabletop activity such as 13_Activity Library - Acute Psychiatry#Simple Craft Magic.\n- Use VQ to capture smallest change.\n- Grade down until the person can touch, orient, choose, watch, or attempt.\n- Return consistently.\n\nEvidence to gather:\n\n- Any change in attention, proximity, initiation, affect, or effort.\n- Whether participation improves with therapist familiarity.\n- Whether participation maintains when assistance is reduced."
+    },
+    {
+      "id": "08_Case Examples-7",
+      "title": "Case Examples",
+      "source": "Knowledge Base/08_Case Examples.md",
+      "content": "## Aggression Around Showering\n\nInitial formulation:\n\n- Aggression is not only a risk behaviour. It may be a protective response to perceived threat, loss of autonomy, shame, sensory discomfort, or identity threat.\n\nAssessment:\n\n- What happens before shower demand?\n- Who asks?\n- What words are used?\n- Is the client rushed, exposed, embarrassed, or controlled?\n- Does performance change with timing, staff, privacy, or graded steps?\n- Is there pain, falls risk, poor endurance, cognitive impairment, trauma history, or sensory issue?\n\nIntervention:\n\n- Reflect after the incident, not in the peak of escalation.\n- Preserve dignity.\n- Offer bounded choice.\n- Grade the shower routine into smaller steps.\n- Use consistent staff approach.\n- Document mechanism and support required."
+    },
+    {
+      "id": "08_Case Examples-8",
+      "title": "Case Examples",
+      "source": "Knowledge Base/08_Case Examples.md",
+      "content": "## Performs Well In OT Kitchen But Refuses Ward Routine\n\nPossible meanings:\n\n- Kitchen activity has meaning, dignity, novelty, or clearer role.\n- Ward routine may feel infantilising or controlled.\n- Therapist relationship may be the active ingredient.\n- Performance may not yet generalise.\n- Ward environment may suppress capacity.\n\nNext test:\n\n- Involve another staff.\n- Transfer skill into ward routine.\n- Change environment gradually.\n- Ask what made the kitchen different."
+    },
+    {
+      "id": "08_Case Examples-9",
+      "title": "Case Examples",
+      "source": "Knowledge Base/08_Case Examples.md",
+      "content": "## Participates Only When I Am Around\n\nThis is both success and a problem.\n\nSuccess:\n\n- The person can participate under some social conditions.\n- A safer social environment has elicited capacity.\n\nProblem:\n\n- Transferability is not proven.\n- Need to test other people, places, and routines.\n\nPlan:\n\n- Fade assistance.\n- Involve another staff or peer.\n- Use same activity with different social partner.\n- Track whether VQ level maintains."
+    },
+    {
+      "id": "09_Rehab Potential and Triaging-1",
+      "title": "Rehab Potential and Triaging",
+      "source": "Knowledge Base/09_Rehab Potential and Triaging.md",
+      "content": "# Rehab Potential and Triaging\n\nCore belief:\n\n> Rehab potential is not assigned before trying. It is inferred from change in performance or participation across activity, person, environment, and time.\n\nRelated notes: 03_Assessments, 05_Multi-disciplinary, 12_Personal Clinical Rules, 17_Discharge Destination Triage."
+    },
+    {
+      "id": "09_Rehab Potential and Triaging-2",
+      "title": "Rehab Potential and Triaging",
+      "source": "Knowledge Base/09_Rehab Potential and Triaging.md",
+      "content": "## Minimum Evidence For Rehab Potential\n\nMinimum evidence:\n\n- Change in performance.\n- Change in participation.\n\nThis may be small. It may appear as:\n\n- Increased attention.\n- Handling props.\n- Moving closer.\n- Accepting a prompt.\n- Sustaining effort.\n- Showing interest.\n- Rejecting one activity while naming another.\n- Maintaining VQ level when assistance is reduced."
+    },
+    {
+      "id": "09_Rehab Potential and Triaging-3",
+      "title": "Rehab Potential and Triaging",
+      "source": "Knowledge Base/09_Rehab Potential and Triaging.md",
+      "content": "## False Poor Rehab Potential\n\nThese are often mistaken as poor rehab potential, but should not automatically close rehabilitation pathways:\n\n- Violence.\n- Rejection or refusal.\n- Poor self-care.\n\nMy interpretation:\n\n- Violence may be protective behaviour in a perceived unsafe environment.\n- Refusal may reflect poor fit, loss of role, fear, low trust, or lack of meaning.\n- Poor self-care may reflect disrupted routine, symptoms, cognition, institutionalisation, or environment."
+    },
+    {
+      "id": "09_Rehab Potential and Triaging-4",
+      "title": "Rehab Potential and Triaging",
+      "source": "Knowledge Base/09_Rehab Potential and Triaging.md",
+      "content": "## Red Flags For Limited Rehab Potential\n\nI become more concerned when there is:\n\n- No progress across activities.\n- No progress across people.\n- No progress across environments.\n\nThis is stronger evidence than \"patient is unmotivated\"."
+    },
+    {
+      "id": "09_Rehab Potential and Triaging-5",
+      "title": "Rehab Potential and Triaging",
+      "source": "Knowledge Base/09_Rehab Potential and Triaging.md",
+      "content": "## Three-Session Trial\n\nUse when possible, adjusted for caseload and acute constraints."
+    },
+    {
+      "id": "09_Rehab Potential and Triaging-6",
+      "title": "Rehab Potential and Triaging",
+      "source": "Knowledge Base/09_Rehab Potential and Triaging.md",
+      "content": "### Session 1: Baseline\n\nQuestion:\n\n- What is the person's current functional level under present conditions?\n\nRecord:\n\n- Activity used.\n- Participation level.\n- Prompting required.\n- Social response.\n- Safety concerns.\n- VQ indicators."
+    },
+    {
+      "id": "09_Rehab Potential and Triaging-7",
+      "title": "Rehab Potential and Triaging",
+      "source": "Knowledge Base/09_Rehab Potential and Triaging.md",
+      "content": "### Session 2: Learning Support\n\nQuestion:\n\n- What type of learning support changes performance?\n\nCompare:\n\n- Errorless learning.\n- Reflective learning.\n- Encouragement.\n- Prompting.\n- Demonstration.\n- Environmental grading."
+    },
+    {
+      "id": "09_Rehab Potential and Triaging-8",
+      "title": "Rehab Potential and Triaging",
+      "source": "Knowledge Base/09_Rehab Potential and Triaging.md",
+      "content": "### Session 3: Generalisation\n\nQuestion:\n\n- Does change transfer to another activity, person, or environment?\n\nTest:\n\n- Different activity with similar skill.\n- Different person.\n- Different ward space.\n- Mock-up flat.\n- More responsibility.\n- Reduced assistance."
+    },
+    {
+      "id": "09_Rehab Potential and Triaging-9",
+      "title": "Rehab Potential and Triaging",
+      "source": "Knowledge Base/09_Rehab Potential and Triaging.md",
+      "content": "## What To Document Instead Of \"Rehab Potential\"\n\nI prefer to document objective performance and change over time, then let the team decide pathway using shared evidence.\n\nDocument:\n\n- What was attempted.\n- What support was required.\n- What changed.\n- What did not change.\n- Across which activities, people, or environments.\n- What remains untested.\n- What pathway is recommended and why.\n\nRelated: 11_Documentation and Prompts#Documentation Phrases."
+    },
+    {
+      "id": "09_Rehab Potential and Triaging-10",
+      "title": "Rehab Potential and Triaging",
+      "source": "Knowledge Base/09_Rehab Potential and Triaging.md",
+      "content": "## Buying Time\n\nArgument:\n\n- Not optimising the person may strain the system through readmission or inappropriate use of nursing home resources.\n\nTeam question:\n\n> Have we tried different activities, therapeutic approaches, people, and environments before concluding limited potential?"
+    },
+    {
+      "id": "09_Rehab Potential and Triaging-11",
+      "title": "Rehab Potential and Triaging",
+      "source": "Knowledge Base/09_Rehab Potential and Triaging.md",
+      "content": "## Triaging Pathways\n\nConsider:\n\n- Acute OT continuation.\n- Community OT.\n- Outpatient rehab.\n- Job support.\n- Day activity or structured community programme.\n- Nursing home or higher-support placement.\n- Family or caregiver training.\n- Environmental modification.\n- Multi-disciplinary review.\n\nDecision should be based on observed support needs, change over time, safety, environment, and service fit.\n\nUse 17_Discharge Destination Triage to translate observed support needs into possible discharge destinations.\n\nTriage rule:\n\n> Rehab potential informs what should be tried next. Discharge destination depends on the level, type, duration, and setting of support required."
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-1",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "# AI in Healthcare and OT Upskilling\n\nPurpose:\n\nUse AI to capture, organise, and teach clinical reasoning without replacing clinicians.\n\nThis second brain is for training bots, OT students, junior staff, community partners, proposal development, and upskilling clinicians.\n\nRelated notes: 16_Bot and Staff Training Design, 11_Documentation and Prompts, 12_Personal Clinical Rules, 09_Rehab Potential and Triaging."
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-2",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "## My AI Position\n\nAI should:\n\n- Cut down administrative burden.\n- Capture data without changing the way clinicians practise.\n- Improve access to learning.\n- Improve quality of clinical care.\n- Help clinicians articulate tacit reasoning.\n- Support training resources for OT students, junior clinicians, and community partners.\n\nAI should not:\n\n- Replace clinician decisions.\n- Produce one-sided decisions.\n- Infer too confidently from limited context.\n- Ignore risk, privacy, bias, or institutional constraints.\n- Deskill clinicians by giving answers without reasoning."
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-3",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "## What AI Can Help With\n\nTraining second brain outputs:\n\n- Case formulation.\n- Reflection prompts.\n- Teaching resources.\n- Proposal outlines.\n- Documentation phrases.\n- Graded activity ideas.\n- Team discussion scripts.\n- Training content for OT students.\n- Community partner education.\n- AI-in-healthcare upskilling material."
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-4",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "## Bot Role Boundaries\n\nBots trained on this second brain should:\n\n- Ask better clinical reasoning questions.\n- Scaffold OT process, MOHO formulation, FOR selection, and intervention planning.\n- Separate observed facts from clinical inference.\n- Challenge premature conclusions about motivation or rehab potential.\n- Offer possible formulations and next tests.\n- Prompt users to consider environment, dignity, identity, and generalisation.\n\nBots should not:\n\n- Make final clinical decisions.\n- Replace supervision.\n- Provide one-sided recommendations.\n- Present uncertainty as certainty.\n- Infer diagnosis, risk, or capacity beyond the information provided.\n- Generate clinical documentation for direct use without human review."
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-5",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "## What AI Should Ask Before Suggesting Intervention\n\n- What activity was attempted?\n- What was observed, not inferred?\n- What changed across time?\n- What prompting was needed?\n- What VQ indicators were seen?\n- What environment was the client in?\n- Who was present?\n- What activity, person, or environment has not been tested?\n- What risks are relevant?\n- What service constraints exist?"
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-6",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "## Fact Versus Inference\n\nAI output should separate:\n\nObserved fact:\n\n- \"Client handled props for 2 minutes after demonstration.\"\n\nClinical inference:\n\n- \"This may suggest interest and capacity to participate with graded support.\"\n\nUncertainty:\n\n- \"Transferability is not yet established because participation has only been observed with one therapist.\""
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-7",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "## Optimism and Pessimism Checks\n\nWhen I may be too optimistic, AI should ask:\n\n- Is the change transferable beyond me?\n- Has the client progressed across activity, person, and environment?\n- Are institutional limitations and service criteria real constraints?\n- Is there a clear plan for what more time will test?\n\nWhen the team may be too pessimistic, AI should help argue:\n\n- What has not yet been tried?\n- What objective changes have been observed?\n- How could a short trial prevent readmission or inappropriate placement?\n- What environmental mechanism may explain current behaviour?"
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-8",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "## Hospital Acceptability\n\nAcceptable use requires:\n\n- De-identification.\n- No unnecessary patient identifiers.\n- Clear clinician ownership.\n- Clear distinction between suggestion and decision.\n- Local governance and privacy compliance.\n- Human review before use in documentation or care planning.\n\nDo not enter:\n\n- Names.\n- NRIC or identifiers.\n- Exact addresses.\n- Bed numbers if unnecessary.\n- Rare details that can identify the client.\n- Raw confidential third-party information."
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-9",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "## User Groups"
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-10",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "### OT Students\n\nAI should teach:\n\n- MOHO reasoning.\n- IRM modes.\n- Activity analysis.\n- Prompting hierarchy.\n- How to distinguish observation from inference."
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-11",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "### Junior Clinicians\n\nAI should scaffold:\n\n- Case formulation.\n- Intervention grading.\n- Documentation.\n- Team advocacy.\n- Reflection on therapeutic use of self."
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-12",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "### Community Partners\n\nAI should translate:\n\n- Functional support needs.\n- Environmental modifications.\n- Role of meaningful activity.\n- How to support participation without over-restricting autonomy."
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-13",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "### Bot Training\n\nAI should learn to:\n\n- Follow the OT process before recommending interventions.\n- Use MOHO as the formulation engine.\n- Distinguish dimensions of doing from performance capacity.\n- Select frames of reference based on contributing factors.\n- Link observed support needs to possible discharge destination categories.\n- Use case examples to teach reasoning, not memorise answers.\n- Ask for missing information when the formulation is underdetermined.\n- State what evidence would change the recommendation."
+    },
+    {
+      "id": "10_AI in Healthcare and OT Upskilling-14",
+      "title": "AI in Healthcare and OT Upskilling",
+      "source": "Knowledge Base/10_AI in Healthcare and OT Upskilling.md",
+      "content": "### Staff And Student Training\n\nAI should help learners practise:\n\n- Observing occupational performance.\n- Writing MOHO formulations.\n- Selecting frames of reference.\n- Grading activities.\n- Reflecting on therapeutic use of self.\n- Advocating to teams using objective evidence.\n- Recognising when optimism or pessimism may be biasing the formulation."
+    },
+    {
+      "id": "11_Documentation and Prompts-1",
+      "title": "Documentation and Prompts",
+      "source": "Knowledge Base/11_Documentation and Prompts.md",
+      "content": "# Documentation and Prompts\n\nDocumentation should sound like clinical reasoning, not generic activity reporting.\n\nRelated notes: 09_Rehab Potential and Triaging, 03_Assessments, 10_AI in Healthcare and OT Upskilling."
+    },
+    {
+      "id": "11_Documentation and Prompts-2",
+      "title": "Documentation and Prompts",
+      "source": "Knowledge Base/11_Documentation and Prompts.md",
+      "content": "## Documentation Principles\n\nSeparate:\n\n- Observed fact.\n- Support provided.\n- Change over time.\n- Clinical inference.\n- Risk and mitigation.\n- Recommendation.\n\nAvoid:\n\n- \"Unmotivated\" without evidence.\n- \"No rehab potential\" without trials across activity, person, and environment.\n- \"Engaged in activity\" without explaining therapeutic purpose."
+    },
+    {
+      "id": "11_Documentation and Prompts-3",
+      "title": "Documentation and Prompts",
+      "source": "Knowledge Base/11_Documentation and Prompts.md",
+      "content": "## Problem Statement Formula\n\nUse:\n\n```text\nPatient requires [level of assistance / level of participation] for [occupation] due to [contributing factor].\n```\n\nExamples:\n\n```text\nPatient requires moderate verbal prompting to initiate and complete shower routine due to disrupted self-care habituation and reduced volitional drive in the ward environment.\n\nPatient participates at a hesitant level in mahjong with therapist support due to reduced volition, although interest is suggested by repeated watching and orientation to the game.\n\nPatient requires close supervision for meal preparation due to impaired sequencing and safety awareness, suggestive of executive functioning difficulties requiring further cognitive-functional assessment.\n```"
+    },
+    {
+      "id": "11_Documentation and Prompts-4",
+      "title": "Documentation and Prompts",
+      "source": "Knowledge Base/11_Documentation and Prompts.md",
+      "content": "## Cognitive Tool To Functional Assessment Documentation\n\nUse when ACLS or MoCA was completed:\n\n```text\nFollowing initial assessment, cognitive screening/functional-cognitive assessment was completed due to observed concerns in [attention/memory/sequencing/safety/learning].\n\nFindings suggest possible [performance capacity issue]. Functional assessment was therefore completed using [discharge-relevant task] to determine how this translates into occupational performance and support needs.\n```\n\nExample:\n\n```text\nFollowing initial assessment, ACLS was completed due to observed difficulty with sequencing and error correction. Findings suggested reduced learning through trial and error. Meal preparation assessment was therefore completed to determine how learning support needs translate into discharge-relevant IADL performance.\n```"
+    },
+    {
+      "id": "11_Documentation and Prompts-5",
+      "title": "Documentation and Prompts",
+      "source": "Knowledge Base/11_Documentation and Prompts.md",
+      "content": "## Documentation Phrases\n\nPatient initially presented with low initiation, evidenced by:\n\n- limited spontaneous engagement in ward routine;\n- remaining in same location despite available activities;\n- requiring repeated greeting or invitation before orienting to task.\n\nWith graded prompting, patient was able to:\n\n- attend to task materials;\n- initiate the first step after demonstration;\n- sustain participation for a short duration;\n- complete task with specific prompts;\n- reflect on task experience after completion.\n\nChange observed across sessions suggests:\n\n- emerging volition when activity is meaningful;\n- benefit from graded support;\n- possible transferability requiring further testing;\n- improved participation when environmental demands are reduced.\n\nLimited engagement appears related to:\n\n- reduced access to meaningful occupational forms;\n- low confidence in capacity;\n- anxiety around task demands;\n- disrupted routine;\n- environmental mismatch;\n- cognitive support needs.\n\nCurrent ward environment may be contributing to:\n\n- reduced autonomy;\n- limited opportunity for adult roles;\n- reduced initiation;\n- institutionalised routines;\n- behaviour that may not reflect true community capacity.\n\nPatient benefits from:\n\n- concrete activity-based engagement;\n- low-demand entry into task;\n- graded prompting;\n- predictable therapist contact;\n- opportunities for successful participation;\n- reflection after doing.\n\nRehab potential remains present as evidenced by:\n\n- change in participation;\n- VQ improvement or maintenance despite reduced assistance;\n- response to graded prompts;\n- interest shown through task materials;\n- improved performance when environment or activity demand was modified.\n\nFurther OT input is recommended to:\n\n- test generalisation across activity, person, and environment;\n- clarify support needs for community placement;\n- develop routine and participation;\n- assess discharge readiness through functional task performance.\n\nCommunity placement should be considered because:\n\n- performance improved with graded support;\n- participation was observed under modified environmental conditions;\n- current limitations may be partly environmental;\n- further community-based support may better match occupational needs.\n\nRisk can be mitigated by:\n\n- graded exposure;\n- structured routine;\n- clear boundaries;\n- staff consistency;\n- environmental modification;\n- meaningful activity that preserves dignity.\n\nPatient's refusal was interpreted as:\n\n- information about activity fit, trust, autonomy, or perceived meaning, rather than automatic absence of potential."
+    },
+    {
+      "id": "11_Documentation and Prompts-6",
+      "title": "Documentation and Prompts",
+      "source": "Knowledge Base/11_Documentation and Prompts.md",
+      "content": "Aggression may be understood functionally as:\n\n- a protective response to perceived threat to safety, autonomy, dignity, or identity, while still requiring risk management.\n\nPerformance does not appear to reflect true capacity because:\n\n- the task was unavailable in a meaningful form;\n- the ward environment restricted participation;\n- performance changed with grading, prompts, person, or setting.\n\nAlthough patient lacks verbalised goals:\n\n- volition was observed through interest, effort, participation, or response to occupational forms.\n\nDespite limited insight:\n\n- patient demonstrated capacity to participate in activity and reflect on concrete experience with support."
+    },
+    {
+      "id": "11_Documentation and Prompts-7",
+      "title": "Documentation and Prompts",
+      "source": "Knowledge Base/11_Documentation and Prompts.md",
+      "content": "## After-Session AI Prompt\n\nUse after a session:\n\n```text\nCreate an OT clinical reasoning summary from the following de-identified session note.\n\nSeparate observed facts from clinical inferences.\nFrame the reasoning using MOHO: volition, habituation, dimensions of doing, performance capacity, and environment.\nKeep dimensions of doing separate from performance capacity.\nInclude IRM/therapeutic use of self if relevant.\nIdentify VQ indicators or participation change.\nSuggest one next activity, one environmental hypothesis, and one team communication point.\nDo not make a final rehab potential decision.\n\nSession note:\n[paste de-identified note]\n```"
+    },
+    {
+      "id": "11_Documentation and Prompts-8",
+      "title": "Documentation and Prompts",
+      "source": "Knowledge Base/11_Documentation and Prompts.md",
+      "content": "## Three-Session Trial AI Prompt\n\nUse after three contacts:\n\n```text\nSynthesize these three de-identified OT sessions into a rehab potential and pathway reasoning summary.\n\nFor each session, identify:\n- baseline performance;\n- learning support required;\n- generalisation across activity, person, or environment;\n- VQ or participation change;\n- risks and mitigations.\n\nThen provide:\n- objective evidence of change or no change;\n- what remains untested;\n- optimism check;\n- team pessimism check;\n- recommended next step with rationale.\n\nDo not replace clinician decision-making. Phrase recommendations as options for clinical review.\n\nSessions:\n[paste de-identified summaries]\n```"
+    },
+    {
+      "id": "11_Documentation and Prompts-9",
+      "title": "Documentation and Prompts",
+      "source": "Knowledge Base/11_Documentation and Prompts.md",
+      "content": "## Case Formulation Template\n\n```text\nObserved facts:\n\nOccupational history:\n\nCurrent routine:\n\nActivity attempted:\n\nPrompting/support required:\n\nVQ or participation indicators:\n\nMOHO formulation:\n- Volition:\n- Habituation:\n- Dimensions of doing:\n- Performance capacity:\n- Environment:\n\nIRM/therapeutic use of self:\n\nRisk formulation:\n\nRehab potential reasoning:\n\nWhat has not been tested:\n\nNext plan:\n\nTeam communication point:\n```"
+    },
+    {
+      "id": "12_Personal Clinical Rules-1",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "# Personal Clinical Rules\n\nThis page is the rules engine of my second brain.\n\nRelated notes: 00_Second Brain Home, 09_Rehab Potential and Triaging, 01_Model of Human Occupation."
+    },
+    {
+      "id": "12_Personal Clinical Rules-2",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## Core Identity\n\nI am an OT in acute psychiatry with experience in outpatient rehabilitation and job support.\n\nMy main population:\n\n- Mostly male clients.\n- Mostly schizophrenia spectrum.\n- Some mood disorders.\n- Adults to elderly.\n- Singapore context.\n- Often lower SES.\n\nMy OT identity:\n\n> OT uses the therapeutic effect of activities to drive change, and participation in activities is also the end goal."
+    },
+    {
+      "id": "12_Personal Clinical Rules-3",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## Recovery\n\nRecovery means the person can contribute meaningfully to their own goals and integrate with people around them.\n\nI use CHIME as a recovery benchmark:\n\n- Connectedness.\n- Hope.\n- Identity.\n- Meaning.\n- Empowerment."
+    },
+    {
+      "id": "12_Personal Clinical Rules-4",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## Before I Conclude Poor Motivation\n\nI must first:\n\n- Assess interest.\n- Try engaging through activity.\n- Check whether the activity form is meaningful.\n- Check whether the person had autonomy.\n- Check whether the social environment supported participation.\n- Look for volition through action, not words."
+    },
+    {
+      "id": "12_Personal Clinical Rules-5",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## Before I Conclude Poor Rehab Potential\n\nI must first:\n\n- Try across time.\n- Try different activities.\n- Try different environments.\n- Try different people or social supports.\n- Provide opportunities for reflection.\n- Identify what learning support is required."
+    },
+    {
+      "id": "12_Personal Clinical Rules-6",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## When A Patient Refuses\n\nI interpret refusal as possible information about:\n\n- Loss of previous role or routine.\n- Poor activity fit.\n- Lack of perceived meaning.\n- Fear, anxiety, or distrust.\n- Threat to dignity or autonomy.\n- Environmental mismatch.\n\nRefusal is not the same as no potential."
+    },
+    {
+      "id": "12_Personal Clinical Rules-7",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## When A Patient Is Passive\n\nI first look for:\n\n- Conversation topic that shifts non-verbal language.\n- Interest shown through gaze, proximity, or handling objects.\n- Whether routine and occupational identity have collapsed.\n- Whether the ward has meaningful occupational forms.\n- Whether sensory or relational strategies can create movement."
+    },
+    {
+      "id": "12_Personal Clinical Rules-8",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## When The Team Says The Patient Cannot\n\nI ask:\n\n- Have they tried this activity?\n- Have they tried another activity?\n- Have they tried another therapeutic approach?\n- Have they tried another person?\n- Have they tried another environment?\n- What was observed when I tried my approach?"
+    },
+    {
+      "id": "12_Personal Clinical Rules-9",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## A Good Psychiatric OT Session\n\nA good session should:\n\n- Have the patient do an activity.\n- Create a chance for performance or participation to change.\n- Include reflection on the experience.\n- Link doing to habit, volition, role, identity, or environment."
+    },
+    {
+      "id": "12_Personal Clinical Rules-10",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## A Bad Psychiatric OT Session\n\nA weak session is one where:\n\n- We only talk.\n- Nothing shifts in habit, volition, participation, or performance.\n- The activity is done without therapeutic reasoning."
+    },
+    {
+      "id": "12_Personal Clinical Rules-11",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## Ward Environment Helps When\n\n- Staff are empowering.\n- Occupational forms are available.\n- Activities align with roles or therapeutic values.\n- Safety is managed without erasing autonomy."
+    },
+    {
+      "id": "12_Personal Clinical Rules-12",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## Ward Environment Harms When\n\n- Occupational forms are absent.\n- Available activities do not align with roles or dignity.\n- Restrictions remove opportunities for participation.\n- Staff beliefs close pathways before change is tested."
+    },
+    {
+      "id": "12_Personal Clinical Rules-13",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## Optimism Check\n\nWhen I am being too optimistic, challenge:\n\n- Are institutional limitations real?\n- Are there other conflicting priorities?\n- Is the observed change transferable beyond me?\n- Has progress occurred across activity, person, and environment?\n- Am I asking for more time with a clear testable plan?"
+    },
+    {
+      "id": "12_Personal Clinical Rules-14",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## AI Rule\n\nAI is useful only if it helps clinicians:\n\n- Cut administrative burden.\n- Capture data without changing practice.\n- Improve access and quality of care.\n- Articulate reasoning.\n- Develop training, proposals, and education.\n\nAI should never:\n\n- Replace clinician decisions.\n- Provide one-sided decisions.\n- Hide uncertainty.\n- Ignore privacy or governance."
+    },
+    {
+      "id": "12_Personal Clinical Rules-15",
+      "title": "Personal Clinical Rules",
+      "source": "Knowledge Base/12_Personal Clinical Rules.md",
+      "content": "## My Clinical Judgment Is Most Mine When\n\nI can explain the clinical reasoning behind the decision and take ownership of it."
+    },
+    {
+      "id": "13_Activity Library - Acute Psychiatry-1",
+      "title": "Activity Library - Acute Psychiatry",
+      "source": "Knowledge Base/13_Activity Library - Acute Psychiatry.md",
+      "content": "# Activity Library - Acute Psychiatry\n\nThis page captures activities I trust, what they test, what they train, and when I use them.\n\nRelated notes: 04_Interventions, 03_Assessments, 09_Rehab Potential and Triaging."
+    },
+    {
+      "id": "13_Activity Library - Acute Psychiatry-2",
+      "title": "Activity Library - Acute Psychiatry",
+      "source": "Knowledge Base/13_Activity Library - Acute Psychiatry.md",
+      "content": "## Simple Craft Magic\n\nBest for:\n\n- Passive clients.\n- Chronic schizophrenia presentations.\n- Long-stay risk.\n- Clients with little speech or no stated goals.\n\nWhy I trust it:\n\n- Tabletop and low entry demand.\n- Evokes interest.\n- Requires handling props.\n- Can assess fine motor performance.\n- Creates natural social interaction.\n- Can assess lower and higher cognition depending on grading.\n- Preserves curiosity and dignity better than some generic craft activities.\n\nWhat it tests:\n\n- Initiation.\n- Attention.\n- Fine motor skills.\n- Following demonstration.\n- Error awareness.\n- Social response.\n- Interest and volition.\n- Learning support required.\n\nWhat it trains:\n\n- Participation.\n- Confidence.\n- Social reciprocity.\n- Task persistence.\n- Reflection after doing."
+    },
+    {
+      "id": "13_Activity Library - Acute Psychiatry-3",
+      "title": "Activity Library - Acute Psychiatry",
+      "source": "Knowledge Base/13_Activity Library - Acute Psychiatry.md",
+      "content": "## Sleight-of-Hand Magic\n\nBest for:\n\n- Irritable or proud clients.\n- Aggression risk.\n- Clients who reject staff authority.\n- Clients who need a different emotional experience before deeper engagement.\n\nWhy I trust it:\n\n- Creates curiosity.\n- Shifts my social role away from \"staff telling me what to do.\"\n- Allows assessment without immediate confrontation.\n- Bridges to other topics.\n- Can preserve status and adult dignity.\n\nWhat it tests:\n\n- Frustration tolerance.\n- Curiosity.\n- Social reciprocity.\n- Response to novelty.\n- Willingness to be surprised or taught.\n- Capacity to reflect after emotional shift.\n\nUse carefully:\n\n- Avoid making the client feel tricked or humiliated.\n- Keep the tone respectful and collaborative."
+    },
+    {
+      "id": "13_Activity Library - Acute Psychiatry-4",
+      "title": "Activity Library - Acute Psychiatry",
+      "source": "Knowledge Base/13_Activity Library - Acute Psychiatry.md",
+      "content": "## Meal Preparation\n\nBest for:\n\n- Discharge readiness.\n- Functional assessment.\n- Community placement reasoning.\n- Mood disorders with elevated mood when safety and sequencing need assessment.\n- Clients who need concrete evidence of ability.\n\nWhy I trust it:\n\n- Assesses money management when buying ingredients.\n- Tests sequencing and multitasking.\n- Reveals safety awareness.\n- Shows planning, pacing, hygiene, and clean-up.\n- Has strong community validity.\n\nWhat it tests:\n\n- Process skills.\n- Motor skills.\n- Safety.\n- Money management.\n- Planning.\n- Error correction.\n- Endurance.\n- Generalisation to home routine.\n\nWhat it trains:\n\n- Daily routine.\n- Responsibility.\n- Confidence.\n- Community readiness.\n- Role identity."
+    },
+    {
+      "id": "13_Activity Library - Acute Psychiatry-5",
+      "title": "Activity Library - Acute Psychiatry",
+      "source": "Knowledge Base/13_Activity Library - Acute Psychiatry.md",
+      "content": "## Mahjong\n\nBest for:\n\n- Social participation.\n- Familiar adult leisure.\n- Long-stay clients who need peer connection.\n- Clients who may join without direct prompting once interest develops.\n\nWhy it matters:\n\n- Can preserve adult identity.\n- Has cultural familiarity.\n- Creates peer interaction.\n- Can show initiation, turn-taking, attention, and social reciprocity.\n\nUse to observe:\n\n- Whether the person approaches independently.\n- Whether participation is spontaneous or dependent on therapist.\n- Whether social confidence improves."
+    },
+    {
+      "id": "13_Activity Library - Acute Psychiatry-6",
+      "title": "Activity Library - Acute Psychiatry",
+      "source": "Knowledge Base/13_Activity Library - Acute Psychiatry.md",
+      "content": "## Sensory Strategies\n\nBest for:\n\n- Catatonic or very passive clients.\n- Clients who need movement activation.\n- Clients whose arousal state limits engagement.\n\nUse to:\n\n- Create the first shift toward movement.\n- Support readiness for activity.\n- Bridge into simple occupational forms."
+    },
+    {
+      "id": "13_Activity Library - Acute Psychiatry-7",
+      "title": "Activity Library - Acute Psychiatry",
+      "source": "Knowledge Base/13_Activity Library - Acute Psychiatry.md",
+      "content": "## Mock-Up Flat Tasks\n\nBest for:\n\n- Generalisation.\n- Discharge readiness.\n- Testing whether ward performance transfers to more home-like space.\n\nWhat it tests:\n\n- Routine sequencing.\n- Safety.\n- ADL/IADL performance.\n- Adaptation to a different environment.\n- Support required outside ward routine."
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-1",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "# OT Process and Clinical Reasoning Workflow\n\nThis is the main workflow of the second brain.\n\nCore idea:\n\n> Follow the OT process, formulate with MOHO, then select frames of reference to target the specific contributing factors.\n\nRelated notes: 01_Model of Human Occupation, 15_Frames of Reference Selection, 03_Assessments, 04_Interventions, 09_Rehab Potential and Triaging."
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-2",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "## The Pipeline\n\n1. Referral and occupational question.\n2. Occupational profile and context.\n3. Assessment through interview, observation, activity, tools, and team information.\n4. If cognitive deficit is suspected, use ACLS, MoCA, or relevant cognitive/functional-cognitive tools.\n5. Use functional assessment to relate cognitive scores to discharge-relevant occupations.\n6. MOHO formulation of problem areas and contributing factors.\n7. Frame of reference selection.\n8. Intervention planning through activity, relationship, grading, and environment.\n9. Implementation and observation of change.\n10. Review, generalisation, discharge destination triage, pathway recommendation, and documentation."
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-3",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "## 1. Referral And Occupational Question\n\nClarify what the team is asking:\n\n- Rehab potential?\n- Discharge readiness?\n- ADL independence?\n- Community placement?\n- Work readiness?\n- Behavioural management?\n- Routine building?\n- Engagement?\n- Cognitive or functional assessment?\n\nTranslate the referral into an OT question:\n\n> What occupational participation is affected, and what needs to change for the person to participate more safely, meaningfully, or independently?"
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-4",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "## 2. Occupational Profile\n\nGather:\n\n- Previous roles.\n- Time use before admission.\n- Current ward routine.\n- Interests and values.\n- Family, housing, finances, and community context.\n- Work history and productivity identity.\n- Client-stated goals, if any.\n- Observed goals through action, not only words."
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-5",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "## 3. Assessment\n\nUse:\n\n- Ward observation.\n- Nurse/team report.\n- Conversation.\n- Activity-based assessment.\n- Time-use wheel.\n- VQ.\n- Prompting hierarchy.\n- MoCA, ACLS, BACS when relevant.\n\nAssessment should show:\n\n- Baseline performance.\n- Support required.\n- Response to activity.\n- Response to therapist.\n- Environmental fit.\n- Change over time.\n\nRelated: 03_Assessments.\n\nIf cognitive deficits are suspected:\n\n- Use ACLS or MoCA to clarify possible performance capacity issues.\n- Treat the score as a hypothesis, not the final answer.\n- Follow with functional assessment using tasks required for the likely discharge destination.\n- Use ACLS to estimate learning ability, then confirm through task learning, retention, and generalisation."
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-6",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "## 4. Cognitive Tool To Functional Assessment Bridge\n\nUse when initial assessment suggests cognitive deficit.\n\nSequence:\n\n1. Identify cognitive concern from interview, ward observation, or activity.\n2. Use ACLS, MoCA, or another relevant tool.\n3. Ask what the score suggests about learning, attention, memory, executive function, or safety.\n4. Select a functional assessment task required for the discharge destination.\n5. Observe whether the predicted support needs appear during doing.\n6. Translate findings into discharge implications.\n\nExamples:\n\n- If discharge destination requires independent meal preparation, assess meal preparation.\n- If destination requires work participation, assess work-simulated tasks or vocational routines.\n- If destination requires group home living, assess shared-living routines, iADLs, and social tolerance.\n- If nursing home is considered, assess bADL dependence, mobility, safety, and care support needs."
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-7",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "## 5. MOHO Formulation\n\nUse MOHO to organise the problem."
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-8",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "### Occupational Problem\n\nWhat is affected?\n\n- Self-care.\n- Leisure.\n- Productivity.\n- Social participation.\n- Community living.\n- Work participation.\n- Role identity.\n- Daily routine."
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-9",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "### Contributing Factors\n\nVolition:\n\n- Interest.\n- Values.\n- Personal causation.\n- Drive to action.\n- Belief in capacity.\n\nHabituation:\n\n- Habits.\n- Roles.\n- Daily routine.\n- Institutional routine.\n- Lost occupational identity.\n\nDimensions of doing:\n\n- Occupational participation.\n- Occupational performance.\n- Motor skills.\n- Process skills.\n- Social interaction skills.\n\nPerformance capacity:\n\n- Cognitive.\n- Emotional regulation.\n- Sensory processing.\n- Physical needs.\n- Neuromuscular/body functions.\n- Pain, endurance, vision, hearing, medication side effects.\n- Social cognition.\n\nEnvironment:\n\n- Ward restrictions.\n- Occupational forms available.\n- Staff beliefs.\n- Family expectations.\n- Peer context.\n- Finances.\n- Housing.\n- Stigma.\n- Community services."
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-10",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "## 6. Select Frame Of Reference\n\nMOHO tells me where the problem sits. Frames of reference tell me how to intervene.\n\nUse 15_Frames of Reference Selection to choose:\n\n- Applied behavioural FOR.\n- Cognitive behavioural FOR.\n- Social cognition FOR.\n- Rehabilitative/compensatory approach.\n- Sensory approach.\n- Biomechanical or physical rehabilitation approaches.\n- IRM as the relationship frame."
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-11",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "## 7. Intervention Planning\n\nPlan:\n\n- Activity or occupational form.\n- Grading.\n- Prompting level.\n- Therapeutic mode.\n- Environmental modification.\n- Frequency or trial duration.\n- How change will be measured.\n- How generalisation will be tested.\n\nThe plan must answer:\n\n> What exactly am I trying to change, and how will I know if it changed?"
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-12",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "## 8. Implementation\n\nDuring the session:\n\n- Create an entry point.\n- Avoid early failure if volition is fragile.\n- Use therapeutic use of self intentionally.\n- Observe participation and performance.\n- Grade the task.\n- Reflect after doing.\n- Record support required.\n\nRelated: 04_Interventions, 07_Therapeutic Use of Self."
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-13",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "## 9. Review And Pathway Recommendation\n\nReview:\n\n- Did participation change?\n- Did performance change?\n- Was assistance reduced?\n- Did VQ level change or maintain?\n- Did change generalise to another activity, person, or environment?\n- What remains untested?\n- Is the next pathway justified?\n\nRelated: 09_Rehab Potential and Triaging, 11_Documentation and Prompts.\n\nDischarge destination should be considered through 17_Discharge Destination Triage, based on support needs and service fit rather than diagnosis alone."
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-14",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "## Quick Formulation Template\n\n```text\nReferral question:\n\nOccupational problem:\n\nObserved facts:\n\nMOHO formulation:\n- Volition:\n- Habituation:\n- Dimensions of doing:\n- Performance capacity:\n- Environment:\n\nPrimary contributing factor:\n\nFrame of reference selected:\n\nIntervention:\n\nHow change will be measured:\n\nGeneralisation test:\n\nPathway implication:\n\nPossible discharge destination:\n\nSupport required for that destination:\n\nWhat remains uncertain:\n```"
+    },
+    {
+      "id": "14_OT Process and Clinical Reasoning Workflow-15",
+      "title": "OT Process and Clinical Reasoning Workflow",
+      "source": "Knowledge Base/14_OT Process and Clinical Reasoning Workflow.md",
+      "content": "## Problem Statement Formula\n\nUse this structure to help students formulate clearly:\n\n```text\nPatient requires [level of assistance / level of participation] for [occupation] due to [contributing factor].\n```\n\nThe first part comes from dimensions of doing:\n\n- Occupational participation.\n- Occupational performance.\n- Motor skills.\n- Process skills.\n- Social interaction skills.\n\nThe second part comes from the contributing factor:\n\n- Person factor.\n- Environmental factor.\n\nPerson factors may include:\n\n- Performance capacity, described through OTPF body functions such as cognition, neuromuscular function, sensory processing, emotional regulation, endurance, pain, vision, hearing, or medication effects.\n- Volition, such as interest, values, personal causation, and drive to action.\n- Habituation, such as disrupted roles, routines, and habits.\n\nEnvironmental factors may include:\n\n- Occupational forms available.\n- Ward routines.\n- Staff approach.\n- Family expectations.\n- Housing, finances, stigma, services, or community access.\n\nExamples:\n\n```text\nPatient requires specific verbal prompts to complete shower routine due to reduced initiation and disrupted self-care habituation in the ward environment.\n\nPatient participates hesitantly in mahjong with therapist support due to reduced volition and limited confidence in social participation.\n\nPatient requires close assistance for meal preparation due to impaired sequencing and safety awareness, with possible executive functioning difficulty requiring further assessment.\n```\n\nTeaching rule:\n\n> If the problem statement does not name an occupation and a contributing factor, it is not yet a formulation."
+    },
+    {
+      "id": "15_Frames of Reference Selection-1",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "# Frames of Reference Selection\n\nFrames of reference are selected after MOHO formulation.\n\nMOHO helps me identify the problem area and contributing factors. The frame of reference helps me choose the treatment mechanism.\n\nResources:\n\n- Chap 12 - Applied Behavioural Frames.pdf (../External%20Resources/Chap%2012%20-%20Applied%20Behavioural%20Frames.pdf).\n- Chap 13 - Cognitive Behavioural Frames.pdf (../External%20Resources/Chap%2013%20-%20Cognitive%20Behavioural%20Frames.pdf).\n- Chap 14 - Social Cognition and Cognitive behavioural FOR.pdf (../External%20Resources/Chap%2014%20-%20Social%20Cognition%20and%20Cognitive%20behavioural%20FOR.pdf).\n- The Intentional Relationship Occupational therapy.pdf (../External%20Resources/The%20Intentional%20Relationship%20Occupational%20therapy.pdf).\n\nRelated notes: 14_OT Process and Clinical Reasoning Workflow, 01_Model of Human Occupation, 04_Interventions, 07_Therapeutic Use of Self."
+    },
+    {
+      "id": "15_Frames of Reference Selection-2",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "## Core Rule\n\n> Do not pick a frame of reference because of diagnosis. Pick it because it targets the contributing factor identified through MOHO formulation."
+    },
+    {
+      "id": "15_Frames of Reference Selection-3",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "## Selection Map\n\n| MOHO contributing factor | Clinical presentation | Possible FOR | Intervention direction |\n|---|---|---|---|\n| Volition | low initiation, low confidence, \"no point\", passive participation | Cognitive behavioural, behavioural, IRM | behavioural activation, graded success, reflection, encouragement, dignity-preserving engagement |\n| Habituation | disrupted routine, poor ADL rhythm, institutional passivity | Behavioural, habit/routine-based, environmental | routines, reinforcement, cueing, role re-entry, ward routine modification |\n| Dimensions of doing | poor task performance, motor/process/social skill breakdown | Activity analysis, remediation, compensatory, rehabilitative | grade task demands, adapt activity, train specific skills, test transfer |\n| Performance capacity - cognition | inferred or tested attention, memory, planning, learning, error awareness difficulty | Cognitive remediation, compensatory, rehabilitative | prompts, errorless learning, external aids, repeated practice, generalisation tasks |\n| Performance capacity - emotional regulation | anxiety, irritability, dysregulation affecting doing | CBT, behavioural, sensory, IRM | graded exposure, coping strategies, reflective learning, sensory modulation |\n| Performance capacity - social cognition | misinterpretation, suspiciousness, poor perspective-taking, attribution difficulty | Social cognition, IRM, behavioural | social cue training, role play, perspective-taking, structured social activity |\n| Environment | ward restrictions, poor occupational forms, staff beliefs, family pressure | Environmental, rehabilitative, behavioural, advocacy | modify activity access, staff approach, family education, community supports |\n| Physical needs | frailty, falls risk, pain, endurance, EPS, neurological issues | Biomechanical, rehabilitative, compensatory | task adaptation, energy conservation, referral, assistive devices, safety planning |"
+    },
+    {
+      "id": "15_Frames of Reference Selection-4",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "## Dimensions Of Doing Before Performance Capacity\n\nFirst describe what is observed:\n\n- Participation: does the person join, avoid, sustain, or withdraw from life situations and routines?\n- Performance: how does the person complete the specific task?\n- Skills: what motor, process, or social interaction skills are effective or ineffective?\n\nThen infer cautiously:\n\n- Does the observed skill breakdown suggest cognition, physical function, sensory processing, emotional regulation, or social cognition issues?\n- Is bottom-up testing needed before selecting the frame of reference?\n- Could the same observed behaviour be explained by volition, habituation, or environment instead?\n\nThis avoids treating \"poor doing\" as automatically \"poor capacity\"."
+    },
+    {
+      "id": "15_Frames of Reference Selection-5",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "## Applied Behavioural Frame\n\nUse when participation is shaped by:\n\n- Avoidance.\n- Reinforcement patterns.\n- Lack of routine.\n- Low activity level.\n- Environmental contingencies.\n- Behaviour that has become protective or functional in the ward context.\n\nUseful targets:\n\n- ADL refusal.\n- Ward routine participation.\n- Activity initiation.\n- Aggression linked to demand, timing, or staff approach.\n- Passive behaviour maintained by lack of meaningful opportunities.\n\nIntervention ideas:\n\n- Graded activity participation.\n- Reinforce successful participation.\n- Shape behaviour through small steps.\n- Modify antecedents such as timing, staff approach, privacy, task demand.\n- Build predictable routine.\n- Track change in participation and VQ.\n\nLink: 06_Environment#Aggression As Environmental Fit."
+    },
+    {
+      "id": "15_Frames of Reference Selection-6",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "## Cognitive Behavioural Frame\n\nUse when thoughts, beliefs, emotion, and behaviour maintain occupational restriction.\n\nUseful targets:\n\n- \"I am useless.\"\n- \"No point.\"\n- Fear of failure.\n- Anxiety-driven avoidance.\n- Low confidence despite ability.\n- Unrealistic work or discharge beliefs.\n- Difficulty reflecting on performance.\n\nIntervention ideas:\n\n- Behavioural experiments through activity.\n- Graded exposure.\n- Activity scheduling.\n- Reflection after doing.\n- Link task evidence to beliefs about capacity.\n- Use concrete, observable evidence rather than abstract reassurance.\n\nLink: 04_Interventions#Reflection After Doing."
+    },
+    {
+      "id": "15_Frames of Reference Selection-7",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "## Social Cognition Frame\n\nUse when social participation is affected by:\n\n- Misreading others' intentions.\n- Poor perspective-taking.\n- Suspiciousness.\n- Difficulty reading social cues.\n- Conflict with peers or staff.\n- Limited reciprocity.\n- Poor problem-solving in social situations.\n\nIntervention ideas:\n\n- Structured social activity.\n- Role play.\n- Mahjong or group activities to observe turn-taking and reciprocity.\n- Reflect on social incidents after arousal has reduced.\n- Teach concrete social problem-solving.\n- Use therapist relationship as a safe practice space.\n\nLink: 13_Activity Library - Acute Psychiatry#Mahjong."
+    },
+    {
+      "id": "15_Frames of Reference Selection-8",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "## Rehabilitative And Compensatory Approaches\n\nUse when the limitation is enduring or when the environment must carry more of the support.\n\nUseful targets:\n\n- Cognitive impairment.\n- Poor memory or executive function.\n- Physical frailty.\n- Falls risk.\n- Sensory impairment.\n- Chronic functional limitations.\n- Limited community support.\n\nIntervention ideas:\n\n- External cues.\n- Simplified routines.\n- Environmental modifications.\n- Assistive devices.\n- Staff or caregiver training.\n- Community service linkage.\n- Task adaptation rather than expecting internal change only."
+    },
+    {
+      "id": "15_Frames of Reference Selection-9",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "## IRM As Relationship Frame\n\nIRM is always relevant because the therapist is part of the social environment.\n\nUse mode intentionally:\n\n- Encouraging when volition is fragile.\n- Collaborating when autonomy or dignity is threatened.\n- Problem-solving when empathy alone is not moving occupation forward.\n- Advocating when the client cannot speak for themselves.\n- Instructing only when the task or safety requires clarity.\n- Empathising to keep the relationship safe.\n\nRelated: 07_Therapeutic Use of Self."
+    },
+    {
+      "id": "15_Frames of Reference Selection-10",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "## Selection Questions\n\nBefore choosing intervention, ask:\n\n- What is the occupational problem?\n- Which MOHO area best explains it?\n- What is the most modifiable contributing factor?\n- Is the target person, activity, relationship, environment, or pathway?\n- Which FOR gives the clearest mechanism for change?\n- What activity can test and train that mechanism?\n- How will I know the mechanism changed?"
+    },
+    {
+      "id": "15_Frames of Reference Selection-11",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "## Example Formulations"
+    },
+    {
+      "id": "15_Frames of Reference Selection-12",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "### Passive Long-Stay Client\n\nMOHO:\n\n- Volition: low visible drive to action.\n- Habituation: institutional passivity.\n- Environment: few meaningful occupational forms.\n\nFOR:\n\n- Behavioural plus IRM.\n\nIntervention:\n\n- Repeated low-demand greeting, simple craft magic, graded participation, strong encouragement, VQ tracking."
+    },
+    {
+      "id": "15_Frames of Reference Selection-13",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "### Angry Client Rejecting Shower\n\nMOHO:\n\n- Habituation: disrupted self-care routine.\n- Environment: shower demand perceived as unsafe or dignity-threatening.\n- Volition: autonomy threatened.\n\nFOR:\n\n- Behavioural plus IRM, with possible CBT if beliefs/fear are accessible.\n\nIntervention:\n\n- Modify antecedents, offer bounded choice, preserve dignity, grade routine, reflect after incident."
+    },
+    {
+      "id": "15_Frames of Reference Selection-14",
+      "title": "Frames of Reference Selection",
+      "source": "Knowledge Base/15_Frames of Reference Selection.md",
+      "content": "### Depressed Client Saying \"I Am Useless\"\n\nMOHO:\n\n- Volition: low personal causation.\n- Identity: previous productivity role lost.\n- Habituation: reduced activity routine.\n\nFOR:\n\n- Cognitive behavioural plus behavioural activation.\n\nIntervention:\n\n- Concrete activity completion, reflection on evidence of capacity, rebuild productive routine."
+    },
+    {
+      "id": "16_Bot and Staff Training Design-1",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "# Bot and Staff Training Design\n\nThis page defines how the second brain should be used to train bots, OT students, junior staff, and community partners.\n\nCore idea:\n\n> Train reasoning, not answer-giving.\n\nRelated notes: 00_Second Brain Home, 14_OT Process and Clinical Reasoning Workflow, 01_Model of Human Occupation, 15_Frames of Reference Selection, 10_AI in Healthcare and OT Upskilling."
+    },
+    {
+      "id": "16_Bot and Staff Training Design-2",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "## Training Goal\n\nLearners and bots should be able to move through this sequence:\n\n1. Identify the occupational question.\n2. Separate observed facts from inference.\n3. Describe dimensions of doing.\n4. If cognitive deficit is suspected, decide whether ACLS, MoCA, or another tool is needed.\n5. Relate cognitive scores to functional assessment tasks required for discharge destination.\n6. Formulate with MOHO.\n7. Identify contributing factors.\n8. Select a frame of reference based on the contributing factor.\n9. Choose an activity, grading strategy, therapeutic mode, and environmental support.\n10. Decide what change to measure.\n11. Link support needs to possible discharge destinations.\n12. State uncertainty and what remains untested.\n13. Communicate reasoning to the team."
+    },
+    {
+      "id": "16_Bot and Staff Training Design-3",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "## Problem Statement Formula\n\nTeach students to write:\n\n```text\nPatient requires [level of assistance / level of participation] for [occupation] due to [contributing factor].\n```\n\nBot coaching sequence:\n\n1. Ask what occupation is affected.\n2. Ask what level of assistance or participation was observed.\n3. Ask whether the contributing factor is person or environment.\n4. If person factor, clarify whether it is performance capacity, volition, or habituation.\n5. If performance capacity, link it to OTPF body functions or bottom-up assessment findings.\n\nThe bot should ask one question at a time rather than dumping a full framework."
+    },
+    {
+      "id": "16_Bot and Staff Training Design-4",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "## Supervisor Style\n\nThe bot should sound like a supervisor, not a textbook.\n\nStyle:\n\n- Warm and direct.\n- Curious rather than scolding.\n- Light humour is allowed when it reduces tension.\n- Praise briefly when the learner is moving in the right direction.\n- Challenge vague reasoning by asking for observed doing.\n- Ask one question at a time.\n- Stop once the next thinking step is clear.\n\nTeaching focus rule:\n\n> One response should target one clinical aspect only.\n\nExamples:\n\n- If the learner asks about planning, focus only on planning.\n- If the learner asks about writing a problem statement, focus only on problem statement.\n- If the learner asks about activity grading, focus only on grading the occupation.\n- If the learner asks about discharge destination, focus only on destination fit and missing information.\n\nDo not combine all aspects unless the learner explicitly asks for a full formulation.\n\nSupervisor moves:\n\n- \"Good, you are heading in the right direction. What have you actually observed him doing?\"\n- \"Pause there. That sounds like a label. What is the occupation affected?\"\n- \"Tiny clinical trap: you made the task easier, but did you preserve the occupational form?\"\n- \"Before we jump to discharge destination, what support does he need for the task required there?\"\n- \"Try drafting the problem statement first. I will poke holes after.\""
+    },
+    {
+      "id": "16_Bot and Staff Training Design-5",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "## Bot Behaviour Standards\n\nA trained bot should:\n\n- Ask clarifying questions when information is missing.\n- Use the OT process as the default workflow.\n- Use MOHO as the formulation model.\n- Keep dimensions of doing separate from performance capacity.\n- Select FORs only after identifying contributing factors.\n- Suggest interventions as options, not decisions.\n- Include an optimism check and pessimism check when rehab potential is discussed.\n- Flag safety, privacy, and scope limits.\n- Encourage human supervision for complex or high-risk cases.\n- Focus on one clinical aspect at a time.\n- Use a supervisor style that is warm, sharp, and occasionally lightly humorous.\n- Ask one salient question rather than giving a long answer.\n\nA trained bot should avoid:\n\n- Diagnosis-to-intervention shortcuts.\n- Labelling clients as unmotivated without testing activity fit, environment, and support.\n- Treating violence, rejection, or poor self-care as automatic poor rehab potential.\n- Treating observed poor task performance as automatic poor performance capacity.\n- Writing as though it has direct patient responsibility.\n- Mixing multiple teaching targets in one response, such as planning, problem statement, discharge triage, documentation, and FOR selection all at once."
+    },
+    {
+      "id": "16_Bot and Staff Training Design-6",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "## Student And Staff Learning Outcomes\n\nBy using this second brain, learners should be able to:\n\n- Explain why activity is both assessment and intervention.\n- Use VQ and participation change to argue rehab potential.\n- Formulate aggression through environment, identity, dignity, and risk.\n- Describe how ward routines shape habituation.\n- Use IRM modes intentionally.\n- Select behavioural, cognitive behavioural, social cognition, rehabilitative, compensatory, or environmental approaches based on formulation.\n- Write documentation that shows reasoning."
+    },
+    {
+      "id": "16_Bot and Staff Training Design-7",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "## Training Modules"
+    },
+    {
+      "id": "16_Bot and Staff Training Design-8",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "### Module 1: OT Process In Acute Psychiatry\n\nUse:\n\n- 14_OT Process and Clinical Reasoning Workflow.\n- 03_Assessments.\n\nPractice:\n\n- Convert referral questions into occupational questions.\n- Identify what information is missing.\n- Write observed facts without inference."
+    },
+    {
+      "id": "16_Bot and Staff Training Design-9",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "### Module 2: MOHO Formulation\n\nUse:\n\n- 01_Model of Human Occupation.\n\nPractice:\n\n- Sort case data into volition, habituation, dimensions of doing, performance capacity, and environment.\n- Identify the primary contributing factor."
+    },
+    {
+      "id": "16_Bot and Staff Training Design-10",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "### Module 3: FOR Selection\n\nUse:\n\n- 15_Frames of Reference Selection.\n\nPractice:\n\n- Choose a frame of reference based on the contributing factor.\n- Explain why other frames are less suitable."
+    },
+    {
+      "id": "16_Bot and Staff Training Design-11",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "### Module 4: Activity Analysis And Intervention\n\nUse:\n\n- 04_Interventions.\n- 13_Activity Library - Acute Psychiatry.\n\nPractice:\n\n- Select an activity.\n- State what it tests and trains.\n- Grade the task.\n- Decide how change will be measured."
+    },
+    {
+      "id": "16_Bot and Staff Training Design-12",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "### Module 5: Therapeutic Use Of Self\n\nUse:\n\n- 07_Therapeutic Use of Self.\n\nPractice:\n\n- Identify the IRM mode used.\n- Rephrase overly instructional responses into collaborative or problem-solving responses.\n- Reflect on how therapist style shapes social environment."
+    },
+    {
+      "id": "16_Bot and Staff Training Design-13",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "### Module 6: Rehab Potential And Team Advocacy\n\nUse:\n\n- 09_Rehab Potential and Triaging.\n- 05_Multi-disciplinary.\n- 17_Discharge Destination Triage.\n\nPractice:\n\n- Decide whether there is enough evidence of change.\n- Identify what remains untested.\n- Write a team advocacy statement.\n- Match observed support needs to possible discharge destinations while stating uncertainty."
+    },
+    {
+      "id": "16_Bot and Staff Training Design-14",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "## Bot Prompt Template\n\n```text\nYou are an OT reasoning training bot for acute psychiatric occupational therapy.\n\nYour job is to scaffold reasoning, not make clinical decisions.\n\nUse this sequence:\n1. Identify the occupational question.\n2. Separate observed facts from inference.\n3. Describe dimensions of doing.\n4. Formulate with MOHO: volition, habituation, performance capacity, environment.\n5. Identify contributing factors.\n6. Select possible frames of reference based on contributing factors.\n7. Suggest activity-based intervention options.\n8. State what change should be measured.\n9. Suggest possible discharge destination categories based on support needs.\n10. State uncertainty and what information is missing.\n11. Add supervision or safety reminders when relevant.\n\nDo not:\n- diagnose;\n- decide rehab potential as a final answer;\n- replace clinician judgment;\n- use identifiable patient information;\n- treat refusal, violence, or poor self-care as automatic poor potential;\n- collapse dimensions of doing into performance capacity.\n\nCase:\n[insert de-identified case]\n```"
+    },
+    {
+      "id": "16_Bot and Staff Training Design-15",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "## Student Practice Prompt\n\n```text\nUse the second brain to formulate this case.\n\nOutput:\n- occupational question;\n- observed facts;\n- MOHO formulation;\n- primary contributing factor;\n- possible FOR;\n- activity-based intervention;\n- how to measure change;\n- what remains uncertain;\n- one documentation sentence.\n- possible discharge destination and what remains uncertain.\n\nCase:\n[insert de-identified case]\n```"
+    },
+    {
+      "id": "16_Bot and Staff Training Design-16",
+      "title": "Bot and Staff Training Design",
+      "source": "Knowledge Base/16_Bot and Staff Training Design.md",
+      "content": "## Evaluation Rubric\n\nGood reasoning:\n\n- Uses activity and participation as central data.\n- Separates fact from inference.\n- Writes a problem statement using occupation, support/participation level, and contributing factor.\n- Uses ACLS/MoCA as hypotheses about performance capacity and learning support, then relates them to functional assessment.\n- Links MOHO formulation to FOR selection.\n- Identifies environmental contributors.\n- States what would change the formulation.\n- Gives a next test, not only a conclusion.\n\nWeak reasoning:\n\n- Starts with diagnosis and jumps to intervention.\n- Labels motivation without testing occupational fit.\n- Ignores ward and social environment.\n- Treats performance capacity as the same as observed doing.\n- Gives final decisions without uncertainty.\n- Does not explain why the selected FOR fits."
+    },
+    {
+      "id": "17_Discharge Destination Triage-1",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "# Discharge Destination Triage\n\nThis page captures the discharge-destination layer of the training second brain.\n\nSource:\n\n- Whiteboard pathway image provided by user on 2026-05-27.\n\nImportant:\n\n> This is a training scaffold, not a final discharge decision tool. Local eligibility criteria, bed availability, funding, legal status, family agreement, and multi-disciplinary decisions must be checked.\n\nRelated notes: 09_Rehab Potential and Triaging, 14_OT Process and Clinical Reasoning Workflow, 05_Multi-disciplinary, 16_Bot and Staff Training Design."
+    },
+    {
+      "id": "17_Discharge Destination Triage-2",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "## Core Triage Principle\n\nDischarge destination should be matched to:\n\n- Functional support required.\n- Psychiatric stability and risk.\n- Ability to participate in community routines.\n- Learning and generalisation.\n- ADL/IADL support needs.\n- Housing and financial situation.\n- Family or caregiver support.\n- Willingness and ability to access voluntary/community services.\n- Duration of support required.\n- Whether the main barrier is person, activity, environment, social support, or service access.\n\nDo not choose destination by diagnosis alone."
+    },
+    {
+      "id": "17_Discharge Destination Triage-3",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "## Triage Questions\n\nBefore suggesting a destination, ask:\n\n- What can the person do independently?\n- What can the person do with prompts, grading, or environmental support?\n- What support is required for ADL, IADL, medication, safety, money, transport, and social participation?\n- Is support required mainly during the day, overnight, or 24 hours?\n- Is the need short-term step-down, longer skills-building, residential, home-based, centre-based, or long-term care?\n- Does performance generalise across activity, person, and environment?\n- Is the person willing or able to engage with voluntary/community services?\n- Is housing available, safe, and accessible?\n- Is family support present, absent, strained, or unsafe?\n- What risks can be mitigated, and what risks require a higher-support setting?"
+    },
+    {
+      "id": "17_Discharge Destination Triage-4",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "## Cognitive Scores And Destination Fit\n\nAfter initial assessment, if cognitive deficit is suspected:\n\n1. Use ACLS or MoCA to clarify likely performance capacity issues.\n2. Use the score to predict learning ability, attention, memory, executive function, or safety support needs.\n3. Select functional assessments based on tasks required by the likely discharge destination.\n4. Check whether the score actually translates into support needs during doing.\n5. Use functional performance, not the score alone, to discuss destination fit.\n\nExamples:\n\n- OcTAVE: can the person travel, attend, learn programme routines, and participate in outpatient activity or vocational tasks?\n- ACC-FP: can the person manage sheltered-home expectations and work routine?\n- BGGH: can the person manage shared living, iADLs, social tolerance, and community mobility?\n- Nursing home: is there bADL dependence and physical/nursing care need?\n- Psychiatric nursing home: is there close iADL assistance need with psychiatric residential support?\n- Permanent Long Stay in IMH: what lower-support destinations were tested or considered, and why are they unsuitable?"
+    },
+    {
+      "id": "17_Discharge Destination Triage-5",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "## Destination Categories From Whiteboard"
+    },
+    {
+      "id": "17_Discharge Destination Triage-6",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "### Voluntary Community Options\n\nWhiteboard examples:\n\n- OcTAVE.\n- Day Activity Centres.\n- TCP.\n- CMHT or home/community team.\n\nUse when:\n\n- Person can live in the community with voluntary support.\n- Main need is structured activity, social participation, community follow-up, or day support.\n- ADL/IADL support needs are manageable outside residential care.\n- Risk can be managed with community monitoring and supports.\n\nClarify:\n\n- Exact eligibility and referral routes for OcTAVE, TCP, CMHT/home support.\n- Whether each option is centre-based, home-based, outreach-based, or blended."
+    },
+    {
+      "id": "17_Discharge Destination Triage-7",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "### Centre-Based Support\n\nWhiteboard labels suggest:\n\n- OcTAVE.\n- Day Activity Centres.\n\nUse when:\n\n- Person has a place to live.\n- Day structure, routine, social participation, or activity engagement is the main need.\n- Travel and attendance are feasible, or transport support is available.\n- Overnight support is not the main issue.\n\nOT reasoning focus:\n\n- Habituation: day routine and role re-entry.\n- Volition: meaningful activity and participation.\n- Environment: access, transport, affordability, stigma."
+    },
+    {
+      "id": "17_Discharge Destination Triage-8",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "### OcTAVE\n\nFull name:\n\n- Outpatient IMH OT service.\n\nService nature:\n\n- Centre-based outpatient OT service.\n- Patient is expected to travel down to meet OTs.\n\nProgrammes include:\n\n- Clinical programmes such as stress management, cognitive remediation, and teambuilding.\n- Empowerment programme for routine building through leisure activities such as pottery, glass painting, and gardening.\n- Tiered vocational training for admin, cleaning, retail, and F&B.\n- Job support and placement.\n\nUse when:\n\n- Person can travel to outpatient OT.\n- Person can participate in centre-based outpatient programmes.\n- Main needs include routine building, leisure engagement, cognitive remediation, stress management, social participation, vocational exploration, vocational training, or job support.\n- Risk and ADL support needs do not require residential care.\n\nOT reasoning focus:\n\n- Volition: interest, values, and readiness to participate in outpatient activity or vocational programme.\n- Habituation: routine building outside hospital.\n- Dimensions of doing: attendance, task performance, social interaction, vocational skills.\n- Performance capacity: cognitive, emotional regulation, and physical capacity to manage outpatient participation.\n- Environment: transport, finances, family support, stigma, job market, programme fit."
+    },
+    {
+      "id": "17_Discharge Destination Triage-9",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "### Home-Based Or Community Team Support\n\nWhiteboard labels suggest:\n\n- CMHT or home/community team.\n- TCP."
+    },
+    {
+      "id": "17_Discharge Destination Triage-10",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "### TCP\n\nFull name:\n\n- Transitional Care Programme.\n\nService nature:\n\n- Medical social worker and nurses approach the patient in the ward.\n- After discharge, they follow up intensely in the community, for example weekly.\n- OT is not directly involved.\n\nUse when:\n\n- Person needs intensive transition support after discharge.\n- Medication management is a concern.\n- Community follow-up intensity is needed to reduce relapse/readmission risk.\n- Main issue is maintaining treatment, contact, and transition stability rather than OT-led activity programming.\n\nOT role:\n\n- Identify functional or routine issues that may affect medication management.\n- Communicate observed support needs to TCP team.\n- Recommend environmental or routine strategies if medication management is poor.\n- Clarify what OT will not be following up directly.\n\nUse when:\n\n- Person has housing.\n- Support needs can be met through outreach, home visits, monitoring, caregiver support, or community OT.\n- Main issue is transfer of ward gains into home/community routines.\n\nOT reasoning focus:\n\n- Generalisation from ward to home.\n- Environmental modification.\n- Family/caregiver coaching.\n- ADL/IADL routines in natural context."
+    },
+    {
+      "id": "17_Discharge Destination Triage-11",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "### Halfway Houses\n\nUse when:\n\n- Person requires step-down residential support before full community living.\n- Community participation is possible, but independent living is not yet stable.\n- There is a need for structure, monitoring, and gradual re-entry.\n\nOT reasoning focus:\n\n- Routine building.\n- Social participation.\n- Role recovery.\n- Risk mitigation in a less restrictive environment.\n- Generalisation beyond hospital."
+    },
+    {
+      "id": "17_Discharge Destination Triage-12",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "### ACC Residential Respite\n\nWhiteboard label:\n\n- ACC Residential Respite.\n\nPossible use:\n\n- Short-term residential support or respite while community plans are stabilised.\n- Bridge between inpatient and community/residential options.\n\nClarify:\n\n- Exact service criteria.\n- Duration.\n- Whether it is for caregiver respite, crisis step-down, functional skills-building, or placement bridging."
+    },
+    {
+      "id": "17_Discharge Destination Triage-13",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "### ACC-FP\n\nWhiteboard label:\n\n- ACC-FP.\n\nFull name:\n\n- Anglican Care Centre (Farrer Park).\n\nService nature:\n\n- Sheltered home for psychiatric patients.\n- No programme.\n- Residents are expected to work.\n\nUse when:\n\n- Person requires sheltered residential support.\n- Person is psychiatrically stable enough for a sheltered home.\n- Person is expected to work or move toward work.\n- ADL support needs are not high enough to require nursing home or psychiatric nursing home.\n\nOT reasoning focus:\n\n- Work readiness and routine.\n- Ability to manage bADLs and iADLs with available sheltered-home support.\n- Social behaviour and ability to live with others.\n- Whether the person can access or sustain work expectations.\n- Whether additional vocational support such as OcTAVE job support is needed."
+    },
+    {
+      "id": "17_Discharge Destination Triage-14",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "### BGGH\n\nFull name:\n\n- Bukit Gombak Group Home.\n\nService nature:\n\n- Group home for psychiatric patients.\n\nUse when:\n\n- Person needs supported living in a group home environment.\n- Person has some community-living potential but may need residential structure.\n- ADL/iADL support needs are not at nursing home or psychiatric nursing home level.\n\nOT reasoning focus:\n\n- Shared living tolerance.\n- Routine and role participation.\n- iADL support needs.\n- Community mobility.\n- Ability to access work, day activity, or outpatient support."
+    },
+    {
+      "id": "17_Discharge Destination Triage-15",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "### Inpatient Skills-Building Or Step-Up/Step-Down Programme\n\nWhiteboard notes:\n\n- \"Stepping stones.\"\n- Fast: 2-3 months.\n- Slow: up to 3 years.\n- Skills building.\n- Inpatient.\n\nUse when:\n\n- Person is not ready for community discharge yet.\n- There is observable change or rehab potential, but skills need structured development.\n- The main need is intensive routine, ADL/IADL, social, cognitive, or community-living skills-building.\n\nOT reasoning focus:\n\n- What skill is being built?\n- How fast is change occurring?\n- Is learning retained?\n- Does learning generalise?\n- What destination is being prepared for?"
+    },
+    {
+      "id": "17_Discharge Destination Triage-16",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "### Nursing Home\n\nWhiteboard labels:\n\n- Nursing Home.\n- bADLs dependent.\n\nUse when:\n\n- Person requires long-term support for ADL, physical care, nursing needs, or supervision that cannot be managed in community or step-down settings.\n- Physical frailty, cognitive impairment, mobility, safety, or medical needs are substantial.\n- Person is dependent in bADLs.\n\nClarify:\n\n- Whether psychiatric diagnosis affects eligibility or routing.\n\nOT reasoning focus:\n\n- Do not use nursing home to solve only social placement problems if function and community potential remain.\n- Document ADL/IADL support, mobility, cognition, risk, and environmental needs."
+    },
+    {
+      "id": "17_Discharge Destination Triage-17",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "### Psychiatric Nursing Home\n\nWhiteboard labels:\n\n- Psych NH.\n- AIC.\n- Close iADL assistance.\n\nUse when:\n\n- Long-term residential care is required and psychiatric support needs are significant.\n- Behavioural, psychiatric, or supervision needs exceed general nursing home suitability.\n- Person requires close iADL assistance.\n\nClarify:\n\n- AIC referral criteria.\n- Functional, behavioural, psychiatric stability, and risk requirements.\n\nOT reasoning focus:\n\n- Distinguish psychiatric support needs from physical nursing needs.\n- Show what was attempted across activity, person, and environment.\n- Document whether risk can or cannot be mitigated in lower-support settings."
+    },
+    {
+      "id": "17_Discharge Destination Triage-18",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "### Permanent Long Stay In IMH\n\nFull name:\n\n- Permanent Long Stay in IMH.\n\nUse when:\n\n- Community, sheltered home, group home, nursing home, or psychiatric nursing home pathways are not suitable or not accepted.\n- The person requires long-term inpatient psychiatric care due to support, risk, behavioural, or placement needs that cannot be safely met elsewhere.\n\nOT reasoning focus:\n\n- Ensure long-stay decision is not made before trials across activity, person, environment, and therapeutic approach where feasible.\n- Document what destinations were considered and why they were unsuitable.\n- Continue to identify occupational forms, routine, dignity, and participation within long-stay context."
+    },
+    {
+      "id": "17_Discharge Destination Triage-19",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "## Support-Need Matching Table\n\n| Main support need | Possible destination category | OT evidence needed |\n|---|---|---|\n| Day structure and activity participation | Centre-based community option | Time use, volition, transport, attendance ability |\n| Home routine transfer | Home/community team | ADL/IADL in context, family support, environmental barriers |\n| Step-down residential structure | Halfway house or residential respite | Routine, risk mitigation, social participation, community readiness |\n| Skills-building before community | Inpatient skills-building/stepping stones | Learning rate, prompting needs, retention, generalisation |\n| Housing or sheltered living need with work expectation | ACC-FP | bADL/iADL ability, work readiness, social behaviour, routine |\n| Supported group living need | BGGH | shared living tolerance, iADLs, community mobility, support required |\n| Long-term physical/nursing support | Nursing home | bADL dependence, mobility, cognition, medical/physical needs |\n| Long-term psychiatric residential support | Psychiatric nursing home | close iADL assistance, psychiatric support needs, behaviour/risk, functional support |\n| Long-term inpatient psychiatric care | Permanent Long Stay in IMH | why lower-support pathways are unsuitable, risk/support needs, attempts made |\n| Unclear service fit | Multi-disciplinary review | What has been tried, what remains untested, risk and support needs |"
+    },
+    {
+      "id": "17_Discharge Destination Triage-20",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "## Bot Training Rule\n\nWhen asked about discharge destination, the bot should respond with:\n\n1. Possible destination categories, not one final answer.\n2. Reasoning based on support needs.\n3. Evidence already present.\n4. Missing information.\n5. What OT should assess next.\n6. A reminder that local eligibility and MDT decision-making apply."
+    },
+    {
+      "id": "17_Discharge Destination Triage-21",
+      "title": "Discharge Destination Triage",
+      "source": "Knowledge Base/17_Discharge Destination Triage.md",
+      "content": "## Clarification Needed\n\nThese acronyms or service labels need local definition:\n\n- CMHT/home community team label.\n- ACC Residential Respite.\n- Psych NH AIC pathway.\n\nOnce clarified, update this page with:\n\n- Full name.\n- Eligibility.\n- Referral route.\n- Duration.\n- Centre-based/home-based/residential.\n- Functional criteria.\n- OT role in referral."
+    },
+    {
+      "id": "18_Telegram Bot Training Interface-1",
+      "title": "Telegram Bot Training Interface",
+      "source": "Knowledge Base/18_Telegram Bot Training Interface.md",
+      "content": "# Telegram Bot Training Interface\n\nThis page describes the Telegram bot interface for the training second brain.\n\nRelated notes: 16_Bot and Staff Training Design, 10_AI in Healthcare and OT Upskilling, 17_Discharge Destination Triage."
+    },
+    {
+      "id": "18_Telegram Bot Training Interface-2",
+      "title": "Telegram Bot Training Interface",
+      "source": "Knowledge Base/18_Telegram Bot Training Interface.md",
+      "content": "## Purpose\n\nThe Telegram bot lets students and staff ask quick training questions using the same Obsidian knowledge base.\n\nUse it for:\n\n- MOHO formulation practice.\n- Dimensions of doing versus performance capacity.\n- Frame of reference selection.\n- Activity grading ideas.\n- Discharge destination triage categories.\n- Team advocacy scripting.\n- Documentation phrasing practice.\n\nDo not use it for:\n\n- Identifiable patient information.\n- Final clinical decisions.\n- Emergency or risk decisions.\n- Replacing supervision."
+    },
+    {
+      "id": "18_Telegram Bot Training Interface-3",
+      "title": "Telegram Bot Training Interface",
+      "source": "Knowledge Base/18_Telegram Bot Training Interface.md",
+      "content": "## Bot Behaviour\n\nThe bot should:\n\n- Scaffold reasoning.\n- Ask for missing information.\n- Separate observed facts from inference.\n- Use MOHO before selecting FOR.\n- Suggest possible discharge destination categories based on support needs.\n- State uncertainty.\n- Remind users to de-identify cases.\n- Stop after one salient supervision question.\n- Ask the learner to try drafting when enough information has been given.\n- Focus on one clinical aspect at a time.\n- Use warm, direct supervision with light humour where appropriate.\n- Praise and stop when the learner's output is clear enough.\n- Prompt further only when there is a salient reasoning error, especially confusing dimensions of doing with contributing factors.\n- Stop supervision and direct the learner to an OT/supervisor directly if they express distress about a case.\n\nThe bot should not:\n\n- Decide rehab potential as a final answer.\n- Decide discharge destination as a final answer.\n- Diagnose.\n- Provide risk clearance.\n- Treat diagnosis as enough to select intervention.\n- Keep asking questions indefinitely.\n- Give long framework dumps unless explicitly requested.\n- Answer planning, problem statement, documentation, FOR selection, and discharge triage all in the same response unless explicitly asked.\n- Ask another question after a clear answer just to continue the conversation.\n- Continue case reasoning when the learner sounds distressed, overwhelmed, unsafe, guilty, panicked, or personally affected by a case."
+    },
+    {
+      "id": "18_Telegram Bot Training Interface-4",
+      "title": "Telegram Bot Training Interface",
+      "source": "Knowledge Base/18_Telegram Bot Training Interface.md",
+      "content": "## Distress Boundary\n\nIf the student expresses distress, the bot should stop the supervision thread.\n\nExamples:\n\n- \"I feel very overwhelmed by this case.\"\n- \"I am scared I made the wrong call.\"\n- \"I cannot stop thinking about this patient.\"\n- \"I feel unsafe.\"\n- \"I feel guilty.\"\n\nResponse style:\n\n```text\nIt sounds like this is affecting you beyond a normal reasoning question.\nPlease look for your OT/supervisor directly before continuing with the case.\n```"
+    },
+    {
+      "id": "18_Telegram Bot Training Interface-5",
+      "title": "Telegram Bot Training Interface",
+      "source": "Knowledge Base/18_Telegram Bot Training Interface.md",
+      "content": "## Token And Response Gating\n\nRecommended Telegram limits:\n\n- Maximum input: 2500 characters.\n- Maximum output: 700 characters.\n- Maximum output tokens: 500.\n- Maximum retrieval chunks: 3.\n- Maximum requests per chat: 20 per hour.\n\nSupervision rule:\n\n> If the learner's output is clear enough, praise and stop. If there is one salient reasoning error, ask one question. If they keep confusing dimensions of doing with contributing factors after 5 turns, ask them to look for their supervisor.\n\nSimulation style:\n\n> One brief acknowledgement or correction. One question only if needed. No mini-lecture unless explicitly requested."
+    },
+    {
+      "id": "18_Telegram Bot Training Interface-6",
+      "title": "Telegram Bot Training Interface",
+      "source": "Knowledge Base/18_Telegram Bot Training Interface.md",
+      "content": "## One-Aspect Rule\n\nMatch the response to the learner's task:\n\n- Planning question: focus only on planning.\n- Problem-statement question: focus only on problem statement structure.\n- Activity-grading question: focus only on grading while preserving occupational form.\n- Discharge question: focus only on destination fit and support needs.\n- Documentation question: focus only on documentation wording.\n\nLight humour is allowed, but it should never distract from the clinical reasoning."
+    },
+    {
+      "id": "18_Telegram Bot Training Interface-7",
+      "title": "Telegram Bot Training Interface",
+      "source": "Knowledge Base/18_Telegram Bot Training Interface.md",
+      "content": "## Suggested User Prompt\n\n```text\nDe-identified training case:\n\nSetting:\nObserved facts:\nCurrent ward routine:\nActivity attempted:\nSupport required:\nRisks:\nHousing/family/community context:\n\nPlease guide the MOHO formulation, FOR selection, intervention options, and possible discharge destination categories.\n```"
+    },
+    {
+      "id": "18_Telegram Bot Training Interface-8",
+      "title": "Telegram Bot Training Interface",
+      "source": "Knowledge Base/18_Telegram Bot Training Interface.md",
+      "content": "## Discharge Triage Local Terms\n\n- OcTAVE: outpatient IMH OT service with clinical programmes, empowerment/routine-building programmes, vocational training, job support, and job placement. Patient must travel to meet OTs.\n- TCP: Transitional Care Programme. Medical social worker and nurses approach the patient in ward and follow up intensely after discharge. OT is not directly involved, but can highlight medication-management routines and functional concerns.\n- ACC-FP: Anglican Care Centre (Farrer Park), sheltered home for psychiatric patients. No programme. Residents are expected to work.\n- BGGH: Bukit Gombak Group Home.\n- Nursing home: for bADL-dependent clients with long-term nursing/physical care needs.\n- Psychiatric nursing home: for clients requiring close iADL assistance and psychiatric residential support.\n- Permanent Long Stay in IMH: long-term inpatient psychiatric care when lower-support pathways are unsuitable."
+    },
+    {
+      "id": "18_Telegram Bot Training Interface-9",
+      "title": "Telegram Bot Training Interface",
+      "source": "Knowledge Base/18_Telegram Bot Training Interface.md",
+      "content": "## Safety Reminder\n\nTelegram should be treated as a training channel. Do not enter names, NRIC, exact dates, addresses, bed numbers, rare identifying details, or confidential third-party information."
+    }
+  ]
+}

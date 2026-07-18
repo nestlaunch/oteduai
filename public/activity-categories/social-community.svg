@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Social and community participation</title>
+  <desc id="desc">Connected places, a shared table and community route markers.</desc>
+  <rect width="800" height="520" fill="#e9f0f3"/>
+  <path d="M80 386c110-42 147-203 266-155s164 188 375 41" fill="none" stroke="#6d9eaa" stroke-width="16" stroke-dasharray="14 20" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#356f79" stroke-width="8"><path d="M136 117c-46 0-70 37-70 75 0 62 70 122 70 122s70-60 70-122c0-38-24-75-70-75Z"/><path d="M660 84c-46 0-70 37-70 75 0 62 70 122 70 122s70-60 70-122c0-38-24-75-70-75Z"/></g>
+  <circle cx="136" cy="190" r="24" fill="#d76754"/><circle cx="660" cy="157" r="24" fill="#d76754"/>
+  <ellipse cx="403" cy="382" rx="154" ry="72" fill="#fff" stroke="#b9c8c3" stroke-width="6"/>
+  <g fill="#2f7d66"><circle cx="340" cy="371" r="18"/><circle cx="403" cy="405" r="18"/><circle cx="466" cy="371" r="18"/></g>
+  <g fill="#efb758"><rect x="321" y="331" width="38" height="28" rx="6"/><rect x="384" y="348" width="38" height="28" rx="6"/><rect x="447" y="331" width="38" height="28" rx="6"/></g>
+</svg>

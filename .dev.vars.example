@@ -1,0 +1,2 @@
+NEXTJS_ENV=development
+OPENAI_API_KEY=replace_with_your_openai_api_key

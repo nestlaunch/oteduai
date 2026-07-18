@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Everyday living activity</title>
+  <desc id="desc">A calm kitchen worktop with ingredients, utensils and a planning list.</desc>
+  <rect width="800" height="520" fill="#e8f0ec"/>
+  <rect y="310" width="800" height="210" fill="#c89c72"/>
+  <rect x="76" y="70" width="188" height="260" rx="16" fill="#fff"/>
+  <g stroke="#9eb2aa" stroke-width="7" stroke-linecap="round"><path d="m118 130 20 18 36-39"/><path d="M196 135h34"/><path d="m118 194 20 18 36-39"/><path d="M196 199h34"/><path d="m118 258 20 18 36-39"/><path d="M196 263h34"/></g>
+  <ellipse cx="493" cy="377" rx="156" ry="55" fill="#fff"/>
+  <path d="M403 363c28-105 143-113 179 0" fill="#e7a74e"/>
+  <path d="M447 343c-8-76 39-104 57-35 22-78 69-43 45 35" fill="#338068"/>
+  <path d="M657 126v206M622 126v206" stroke="#415d54" stroke-width="15" stroke-linecap="round"/>
+  <path d="M628 128c0-38 58-38 58 0v40h-58Z" fill="#f6f8f7" stroke="#415d54" stroke-width="10"/>
+  <circle cx="336" cy="392" r="46" fill="#d66351"/>
+</svg>

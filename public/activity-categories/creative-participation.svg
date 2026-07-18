@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Creative participation materials</title>
+  <desc id="desc">Paper, playing cards and mahjong tiles arranged on a shared activity table.</desc>
+  <rect width="800" height="520" fill="#f3ece9"/>
+  <path d="M0 390C170 320 255 460 430 398s252-88 370-26v148H0Z" fill="#dfece5"/>
+  <rect x="110" y="88" width="250" height="260" rx="22" fill="#fff" transform="rotate(-7 235 218)"/>
+  <path d="M170 270 234 146l82 134Z" fill="#d7725d"/>
+  <circle cx="240" cy="245" r="54" fill="#efbd5d"/>
+  <rect x="454" y="116" width="124" height="184" rx="14" fill="#fff" transform="rotate(10 516 208)"/>
+  <path d="M516 155c-34 31-42 63 0 104 42-41 34-73 0-104Z" fill="#267d65"/>
+  <g fill="#fff" stroke="#bdc9c4" stroke-width="4">
+    <rect x="410" y="345" width="86" height="64" rx="9"/>
+    <rect x="505" y="333" width="86" height="64" rx="9"/>
+    <rect x="600" y="348" width="86" height="64" rx="9"/>
+  </g>
+  <g fill="#cf6755"><circle cx="453" cy="377" r="10"/><circle cx="548" cy="365" r="10"/><circle cx="643" cy="380" r="10"/></g>
+  <path d="M55 70c85 5 93 42 128 82" fill="none" stroke="#276e7a" stroke-width="18" stroke-linecap="round" opacity=".55"/>
+</svg>
