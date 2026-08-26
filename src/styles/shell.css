@@ -21,7 +21,7 @@
   border-radius: 7px;
   background: var(--ink);
   color: #fff;
-  font-size: 13px;
+  font-size: 11px;
   font-weight: 750;
 }
 .brand-copy { display: flex; flex-direction: column; font-size: 14px; line-height: 1.08; }
@@ -43,6 +43,9 @@
 }
 .nav-link:hover { background: #f0f4f1; color: var(--ink); }
 .nav-link.active { background: var(--green-soft); color: var(--green-dark); }
+.nav-link.disabled { cursor: not-allowed; opacity: .38; }
+.nav-link.disabled:hover { background: transparent; color: var(--muted); }
+.nav-link.disabled small { margin-left: auto; font-size: 8px; font-weight: 720; letter-spacing: .04em; text-transform: uppercase; }
 
 .sidebar-note {
   display: flex;
@@ -87,11 +90,50 @@
   color: var(--muted);
   cursor: pointer;
 }
+.topbar-actions { display: flex; align-items: center; gap: 8px; margin-left: 14px; }
+.topbar-actions .profile-button { margin-left: 0; }
+.settings-menu { position: relative; }
+.settings-trigger { display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--muted); cursor: pointer; }
+.settings-trigger:hover, .settings-trigger.active { border-color: #9db9ae; background: var(--green-soft); color: var(--green-dark); }
+.settings-popover { position: absolute; top: 44px; right: 0; z-index: 80; width: 380px; max-height: calc(100vh - 78px); overflow-x: hidden; overflow-y: auto; border: 1px solid #d6e0db; border-radius: 12px; background: #fff; box-shadow: 0 20px 55px rgba(22, 45, 36, .17); }
+.settings-popover > header { display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--line); padding: 17px 18px; }
+.settings-popover > header > span { display: grid; width: 32px; height: 32px; place-items: center; border-radius: 8px; background: var(--green-soft); color: var(--green); }
+.settings-popover > header > div, .settings-section-heading > span { display: flex; flex-direction: column; gap: 2px; }
+.settings-popover strong { font-size: 12px; }
+.settings-popover small { color: var(--muted); font-size: 9px; line-height: 1.35; }
+.settings-section-heading { display: flex; align-items: flex-start; gap: 9px; padding: 17px 18px 10px; color: var(--green); }
+.settings-section-heading > span strong { color: var(--ink); }
+.text-size-options { display: grid; gap: 6px; padding: 0 12px 15px; }
+.text-size-options button { display: grid; min-height: 58px; grid-template-columns: 40px minmax(0, 1fr) 18px; align-items: center; gap: 10px; border: 1px solid transparent; border-radius: 8px; background: transparent; color: var(--ink); padding: 8px 10px; text-align: left; cursor: pointer; }
+.text-size-options button:hover { background: #f5f8f6; }
+.text-size-options button.selected { border-color: #add0c2; background: var(--green-soft); color: var(--green-dark); }
+.text-size-options button > span:nth-child(2) { display: flex; flex-direction: column; gap: 2px; }
+.text-size-options button > svg { color: var(--green); }
+.text-size-sample { display: grid; width: 38px; height: 38px; place-items: center; border-radius: 7px; background: #eef3f0; color: var(--ink); font-weight: 700; }
+.text-size-sample.standard { font-size: 10px; }.text-size-sample.comfortable { font-size: 13px; }.text-size-sample.large { font-size: 16px; }
+.settings-divider { height: 1px; background: var(--line); }
+.student-setting-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; padding: 0 18px 14px; }
+.student-setting-fields label { display: grid; gap: 6px; }
+.student-setting-fields label > span { display: flex; align-items: center; gap: 5px; color: var(--muted); font-size: 9px; font-weight: 700; text-transform: uppercase; }
+.student-setting-fields select { width: 100%; min-height: 38px; border: 1px solid #ccd8d2; border-radius: 7px; outline: 0; background: #fff; color: var(--ink); padding: 0 9px; font-size: 11px; }
+.student-setting-fields select:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgba(22,125,95,.09); }
+.settings-personality-options { display: grid; gap: 5px; padding: 0 12px 15px; }
+.settings-personality-options label { display: grid; min-height: 48px; grid-template-columns: 16px minmax(0, 1fr) 16px; align-items: center; gap: 8px; border: 1px solid transparent; border-radius: 8px; padding: 7px 9px; cursor: pointer; }
+.settings-personality-options label:hover { background: #f5f8f6; }
+.settings-personality-options label.selected { border-color: #add0c2; background: var(--green-soft); }
+.settings-personality-options input { accent-color: var(--green); }
+.settings-personality-options label > span { display: flex; min-width: 0; flex-direction: column; gap: 2px; }
+.settings-personality-options label > svg { color: var(--green); }
+.settings-save-row { display: flex; align-items: center; gap: 10px; border-top: 1px solid var(--line); padding: 12px 18px; }
+.settings-save-row .primary-button { min-height: 36px; flex: 0 0 auto; padding: 0 12px; font-size: 10px; }
+.settings-save-row > span { color: var(--muted); font-size: 9px; line-height: 1.35; }
+.settings-popover > footer { border-top: 1px solid var(--line); background: #f8faf9; color: var(--faint); padding: 11px 18px; font-size: 8px; line-height: 1.4; }
 
 .app-loading { display: grid; min-height: 100vh; place-content: center; justify-items: center; gap: 12px; color: var(--muted); }
 .app-loading p { margin: 0; font-size: 13px; }
 
 .page-content { padding: 58px 48px 88px; }
+.page-content.chat-page-content { width: 100%; height: calc(100vh - 70px); padding: 0; }
 .content-column, .coach-column, .lesson-column, .ask-layout { width: min(100%, 880px); margin: 0 auto; }
 .companion-page { width: min(100%, 820px); }
 .page-heading { margin-bottom: 30px; }

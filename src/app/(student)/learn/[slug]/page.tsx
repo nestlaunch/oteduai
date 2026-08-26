@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { LearningCheck } from "@/components/learning-check";
+import { OctaveStudentOnly } from "@/components/octave-student-only";
 import { getLearningModule, learningModules } from "@/lib/learning";
 
 export function generateStaticParams() {
@@ -10,8 +11,6 @@ export default async function LearningModulePage({ params }: { params: Promise<{
   const { slug } = await params;
   const lesson = getLearningModule(slug);
   if (!lesson) notFound();
-  const lessonIndex = learningModules.findIndex((module) => module.slug === lesson.slug);
-  const nextModule = learningModules[lessonIndex + 1];
 
-  return <LearningCheck key={lesson.slug} module={lesson} nextModule={nextModule} />;
+  return <OctaveStudentOnly><LearningCheck key={lesson.slug} module={lesson} /></OctaveStudentOnly>;
 }

@@ -1,15 +1,15 @@
-export type EpaCriterion = {
-  id: string;
-  label: string;
-  prompt: string;
-};
-
 export type EpaDefinition = {
   id: string;
   code: string;
   title: string;
-  criteria: EpaCriterion[];
+  assessmentMethods: EpaAssessmentMethod[];
 };
+
+export type EpaAssessmentMethod =
+  | "Short practice observation"
+  | "Entrustment-based discussion"
+  | "Case notes evaluation"
+  | "Observation of group therapy";
 
 export type ActivityIdea = {
   id: string;
@@ -31,123 +31,38 @@ export type ActivityCategory = {
   ideaIds: string[];
 };
 
-// Draft mappings derived from the current OT knowledge base. Replace these with
-// the institution's approved EPA wording before using the tracker for assessment.
+// Approved titles transcribed from OT EPA Handbook v1_Jan 2025. The tracker
+// organises formative encounters only; it must not make entrustment decisions.
 export const epaDefinitions: EpaDefinition[] = [
   {
     id: "occupational-assessment",
     code: "EPA 1",
-    title: "Assess occupational performance",
-    criteria: [
-      {
-        id: "occupational-question",
-        label: "Occupational question",
-        prompt: "What occupation or participation issue was being explored?",
-      },
-      {
-        id: "observed-performance",
-        label: "Observed performance",
-        prompt: "What was directly observed, including support or prompting required?",
-      },
-      {
-        id: "evidence-gap",
-        label: "Evidence still needed",
-        prompt: "What remains unknown or requires further assessment?",
-      },
-    ],
+    title: "Assessing occupational performance of an individual",
+    assessmentMethods: ["Short practice observation", "Entrustment-based discussion", "Case notes evaluation"],
   },
   {
-    id: "clinical-formulation",
+    id: "therapy-planning",
     code: "EPA 2",
-    title: "Develop an occupational formulation",
-    criteria: [
-      {
-        id: "occupational-impact",
-        label: "Occupational impact",
-        prompt: "How is occupational participation or performance affected?",
-      },
-      {
-        id: "contributing-factors",
-        label: "Contributing factors",
-        prompt: "Which person, occupation or environmental factors may be contributing?",
-      },
-      {
-        id: "uncertainty",
-        label: "Uncertainty and alternatives",
-        prompt: "Which parts are inference, and what alternative explanation should be tested?",
-      },
-    ],
+    title: "Planning therapy to maximise occupational participation",
+    assessmentMethods: ["Entrustment-based discussion", "Case notes evaluation"],
   },
   {
-    id: "intervention-planning",
+    id: "therapy-implementation",
     code: "EPA 3",
-    title: "Plan and grade intervention",
-    criteria: [
-      {
-        id: "clinical-objective",
-        label: "Clinical objective",
-        prompt: "What occupational change or clinical question should the activity address?",
-      },
-      {
-        id: "activity-rationale",
-        label: "Activity and rationale",
-        prompt: "What activity was considered, and why does it fit this objective?",
-      },
-      {
-        id: "grading-risk",
-        label: "Grading and risk",
-        prompt: "How would demand, support and risk be adjusted?",
-      },
-      {
-        id: "outcome",
-        label: "Response and next test",
-        prompt: "What response was observed, and what should be tested next?",
-      },
-    ],
+    title: "Implementing therapy to maximise participation in meaningful occupation(s)",
+    assessmentMethods: ["Short practice observation", "Entrustment-based discussion", "Case notes evaluation", "Observation of group therapy"],
   },
   {
-    id: "clinical-communication",
+    id: "transition-of-care",
     code: "EPA 4",
-    title: "Communicate clinical reasoning",
-    criteria: [
-      {
-        id: "essential-evidence",
-        label: "Essential evidence",
-        prompt: "Which facts, support needs and changes are important to communicate?",
-      },
-      {
-        id: "clinical-meaning",
-        label: "Clinical meaning",
-        prompt: "Why do these findings matter for occupational therapy?",
-      },
-      {
-        id: "team-message",
-        label: "Team message",
-        prompt: "What concise recommendation or next step should be discussed?",
-      },
-    ],
+    title: "Planning for transition of care to support occupational transition",
+    assessmentMethods: ["Entrustment-based discussion"],
   },
   {
-    id: "reflective-practice",
+    id: "patient-education",
     code: "EPA 5",
-    title: "Use supervision and reflection",
-    criteria: [
-      {
-        id: "feedback",
-        label: "Feedback understood",
-        prompt: "What feedback did you receive or seek?",
-      },
-      {
-        id: "reflection",
-        label: "Reflection",
-        prompt: "What assumption, action or response would you reconsider?",
-      },
-      {
-        id: "next-action",
-        label: "Next action",
-        prompt: "What specific action will you take in the next relevant opportunity?",
-      },
-    ],
+    title: "Conducting education for patient, client, or caregivers",
+    assessmentMethods: ["Short practice observation", "Entrustment-based discussion", "Case notes evaluation"],
   },
 ];
 

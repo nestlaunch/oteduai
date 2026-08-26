@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "OT Learning Companion",
-  description: "A guided learning companion for OT students before and during CPE.",
+  title: "Therapy Learning Companion (TLC)",
+  description: "An application-focused learning companion for therapy students before and during CPE.",
 };
 
 export default function RootLayout({

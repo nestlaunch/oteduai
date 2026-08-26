@@ -7,22 +7,26 @@
     "predev": "npm run content:build",
     "build": "next build --webpack",
     "prebuild": "npm run content:build",
-    "dev": "next dev",
-    "start": "next start",
+    "dev": "npm run pages:dev",
+    "dev:web": "npm run pages:dev",
+    "dev:ui": "next dev --port 3000",
+    "pages:dev": "npm run build && wrangler pages dev out --port 8788",
     "lint": "eslint",
-    "preview": "npm run content:build && opennextjs-cloudflare build && opennextjs-cloudflare preview",
-    "deploy": "npm run content:build && opennextjs-cloudflare build && opennextjs-cloudflare deploy",
-    "upload": "npm run content:build && opennextjs-cloudflare build && opennextjs-cloudflare upload",
-    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
+    "preview": "npm run pages:dev",
+    "deploy": "npm run build && wrangler pages deploy",
+    "cf-typegen": "wrangler types --env-file .dev.vars.example --env-interface CloudflareEnv cloudflare-env.d.ts"
   },
   "dependencies": {
+    "better-auth": "^1.6.26",
+    "jspdf": "^4.2.1",
     "lucide-react": "^1.24.0",
+    "mammoth": "^1.12.0",
     "next": "16.2.10",
+    "pdfjs-dist": "^6.2.108",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "^1.20.1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

@@ -94,6 +94,16 @@
       "title": "Telegram Bot Training Interface",
       "source": "Knowledge Base/18_Telegram Bot Training Interface.md",
       "chunks": 9
+    },
+    {
+      "title": "OT EPA and WBA Framework",
+      "source": "Knowledge Base/19_OT EPA and WBA Framework.md",
+      "chunks": 4
+    },
+    {
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "chunks": 37
     }
   ],
   "chunks": [
@@ -977,7 +987,7 @@
       "id": "15_Frames of Reference Selection-1",
       "title": "Frames of Reference Selection",
       "source": "Knowledge Base/15_Frames of Reference Selection.md",
-      "content": "# Frames of Reference Selection\n\nFrames of reference are selected after MOHO formulation.\n\nMOHO helps me identify the problem area and contributing factors. The frame of reference helps me choose the treatment mechanism.\n\nResources:\n\n- Chap 12 - Applied Behavioural Frames.pdf (../External%20Resources/Chap%2012%20-%20Applied%20Behavioural%20Frames.pdf).\n- Chap 13 - Cognitive Behavioural Frames.pdf (../External%20Resources/Chap%2013%20-%20Cognitive%20Behavioural%20Frames.pdf).\n- Chap 14 - Social Cognition and Cognitive behavioural FOR.pdf (../External%20Resources/Chap%2014%20-%20Social%20Cognition%20and%20Cognitive%20behavioural%20FOR.pdf).\n- The Intentional Relationship Occupational therapy.pdf (../External%20Resources/The%20Intentional%20Relationship%20Occupational%20therapy.pdf).\n\nRelated notes: 14_OT Process and Clinical Reasoning Workflow, 01_Model of Human Occupation, 04_Interventions, 07_Therapeutic Use of Self."
+      "content": "# Frames of Reference Selection\n\nFrames of reference are selected after MOHO formulation.\n\nMOHO helps me identify the problem area and contributing factors. The frame of reference helps me choose the treatment mechanism.\n\nResources:\n\n- Chap 12 - Applied Behavioural Frames.pdf (../External%20Resources/Chap%2012%20-%20Applied%20Behavioural%20Frames.pdf).\n- Chap 13 - Cognitive Behavioural Frames.pdf (../External%20Resources/Chap%2013%20-%20Cognitive%20Behavioural%20Frames.pdf).\n- Chap 14 - Social Cognition and Cognitive behavioural FOR.pdf (../External%20Resources/Chap%2014%20-%20Social%20Cognition%20and%20Cognitive%20behavioural%20FOR.pdf).\n\nRelated notes: 14_OT Process and Clinical Reasoning Workflow, 01_Model of Human Occupation, 04_Interventions"
     },
     {
       "id": "15_Frames of Reference Selection-2",
@@ -1332,6 +1342,252 @@
       "title": "Telegram Bot Training Interface",
       "source": "Knowledge Base/18_Telegram Bot Training Interface.md",
       "content": "## Safety Reminder\n\nTelegram should be treated as a training channel. Do not enter names, NRIC, exact dates, addresses, bed numbers, rare identifying details, or confidential third-party information."
+    },
+    {
+      "id": "19_OT EPA and WBA Framework-1",
+      "title": "OT EPA and WBA Framework",
+      "source": "Knowledge Base/19_OT EPA and WBA Framework.md",
+      "content": "# OT EPA and WBA Framework"
+    },
+    {
+      "id": "19_OT EPA and WBA Framework-2",
+      "title": "OT EPA and WBA Framework",
+      "source": "Knowledge Base/19_OT EPA and WBA Framework.md",
+      "content": "## Source provenance\n\n- Primary source: `OT EPA Handbook v1_Jan 2025.pdf`\n- Supporting sources: `OT CPE 2 to 4 CPE Learning Outcomes_20250519.pdf`, `OT EPA Student Workbook v1.2_Apr 2025.docx`, `OT CPE WBA form_v2.pdf`, and `SPEF-R2 summary template_v1.docx`\n- Source folder supplied for the EPA Builder: `C:\\Users\\kuang\\OneDrive\\Desktop\\IMH\\ICE Course\\OT specific\\drive-download-20250812T013450Z-1-001\\4. EPA and WBA`\n- Product use: approved wording and workflow provenance for the Therapy Learning Companion (TLC). The application must not make entrustment decisions."
+    },
+    {
+      "id": "19_OT EPA and WBA Framework-3",
+      "title": "OT EPA and WBA Framework",
+      "source": "Knowledge Base/19_OT EPA and WBA Framework.md",
+      "content": "## Five OT Core EPAs\n\n1. Assessing occupational performance of an individual.\n2. Planning therapy to maximise occupational participation.\n3. Implementing therapy to maximise an individual's participation in meaningful occupation(s).\n4. Planning for transition of care (transfer/discharge) to support occupational transition.\n5. Conducting education for patient/client/caregivers."
+    },
+    {
+      "id": "19_OT EPA and WBA Framework-4",
+      "title": "OT EPA and WBA Framework",
+      "source": "Knowledge Base/19_OT EPA and WBA Framework.md",
+      "content": "## Assessment boundary\n\n- A workplace-based assessment is a formative observation and feedback event associated with a case and session.\n- One WBA may cover all applicable EPAs in that session.\n- Ad hoc entrustment records the supervision needed in that context. It is not a lasting or summative decision.\n- Halfway and final summative entrustment decisions remain with the clinical educator and use multiple sources, including WBAs, SPEF-R2 competencies, A-RICH qualities, student self-assessment, and educator consensus.\n- The app may organise observations, show coverage gaps, and prepare summaries. It must not infer or assign an entrustment level."
+    },
+    {
+      "id": "20_Team Building Programme-1",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "# Team Building Programme"
+    },
+    {
+      "id": "20_Team Building Programme-2",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "## Approved source pack\n\nThis programme summary is derived from the following IMH Team Building resources supplied for the Clinical Rehabilitation Programme:\n\n- `1 - Non-verbal communication (TeamB).pptx`\n- `2 - Reading the room (TeamB).pptx`\n- `3 - Assertiveness (TeamB).pptx`\n- `4 - Starting a conversation (TeamB).pptx`\n- `5 - Active listening (TeamB).docx`\n- `6 - Maintaining and ending a conversation (TeamB).pptx`\n- `7 - Teamwork skills (TeamB).pptx`\n- `8 - Conflict resolution (TeamB).pptx`\n\nWhen this material is relevant in the learning companion, identify it as **IMH resource: Team Building Programme**. Use it as educational context for reflection, activity planning and preparation for supervision. It is not a substitute for clinical judgement, local safety procedures or an individualised intervention plan."
+    },
+    {
+      "id": "20_Team Building Programme-3",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "## Programme overview\n\nThe Team Building Programme is an eight-session sequence that develops social communication, participation and collaboration through short teaching segments, structured activities, role-play and reflection. The sequence moves from interpreting non-verbal communication to starting, sustaining and ending conversations, then applies those foundations to teamwork and conflict resolution.\n\nA consistent facilitation pattern across the source pack is:\n\n1. Set ground rules and introduce the session objective.\n2. Use a warm-up or short demonstration to activate prior experience.\n3. Teach and model one or more practical strategies.\n4. Practise through a game, group task, case discussion or role-play.\n5. Invite reflection on what helped, what was difficult and what could be tried next time.\n\nFacilitators can grade activities by changing the complexity of instructions, number of communication channels, familiarity of the topic, group size, time pressure and amount of prompting or structure. Match grading to the group and discuss safety or clinical concerns with the supervising clinician."
+    },
+    {
+      "id": "20_Team Building Programme-4",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "## Session 1 — Non-verbal communication"
+    },
+    {
+      "id": "20_Team Building Programme-5",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Focus\n\nRecognise how posture, facial expression, gestures and eye contact communicate emotions, attitudes and intentions. Notice how non-verbal cues can support understanding, relationship-building and feedback."
+    },
+    {
+      "id": "20_Team Building Programme-6",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Practice ideas from the source\n\n- **Frozen in fear:** use body position and expression to communicate an emotion or situation.\n- **What are you saying?:** explore how meaning changes when spoken words are unavailable.\n- **Guess my emotion:** infer emotion from facial expression and body language.\n- **Telephone charades:** pass a non-verbal message through a group and compare the final message with the original.\n- **Non-verbal improv:** communicate in a short scenario without relying on speech."
+    },
+    {
+      "id": "20_Team Building Programme-7",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Reflection prompts\n\n- Which non-verbal cues were easiest or hardest to notice?\n- When did a cue clarify the message, and when did it create ambiguity?\n- What could you check rather than assume when another person's body language is unclear?"
+    },
+    {
+      "id": "20_Team Building Programme-8",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "## Session 2 — Reading the room"
+    },
+    {
+      "id": "20_Team Building Programme-9",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Focus\n\nDevelop awareness of the unspoken mood, atmosphere and group dynamics in a situation. Combine observation with context rather than relying on one cue."
+    },
+    {
+      "id": "20_Team Building Programme-10",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Strategies\n\n- Observe reactions, facial expressions and body language.\n- Listen to the content, pace and tone of speech.\n- Consider **TPO: Time, Place or Person, and Occasion**.\n- Use active listening, perspective-taking and empathy.\n- Gather more context before deciding what a situation means."
+    },
+    {
+      "id": "20_Team Building Programme-11",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Practice ideas from the source\n\nDiscuss everyday scenarios in which an interruption, disclosure or formal occasion changes what an appropriate response might be. Identify the cues, consider alternative interpretations and decide what information would help confirm the reading."
+    },
+    {
+      "id": "20_Team Building Programme-12",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "## Session 3 — Assertiveness"
+    },
+    {
+      "id": "20_Team Building Programme-13",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Focus\n\nDifferentiate passive, aggressive and assertive communication. Assertiveness means expressing thoughts, feelings, needs and boundaries clearly and respectfully while considering the rights and perspectives of others."
+    },
+    {
+      "id": "20_Team Building Programme-14",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Strategies\n\n- Use clear, direct and respectful language.\n- Match verbal communication with calm posture, tone and eye contact.\n- Use “I” statements and describe the specific situation.\n- Set boundaries and say no when appropriate.\n- Look for compromise and shared problem-solving.\n- Regulate emotion before or during a difficult interaction.\n- Use the **ABC structure:** “I feel A when B happens. I would feel better if C.”"
+    },
+    {
+      "id": "20_Team Building Programme-15",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Practice ideas from the source\n\nRole-play common situations requiring a request, boundary, disagreement or compromise. Compare how passive, aggressive and assertive responses affect the interaction."
+    },
+    {
+      "id": "20_Team Building Programme-16",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "## Session 4 — Starting a conversation"
+    },
+    {
+      "id": "20_Team Building Programme-17",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Focus\n\nInitiate interaction to exchange information, build relationships, network or reduce social isolation. Recognise common barriers such as social anxiety, language differences, fear of conflict, limited topic ideas and uncertainty about how to begin."
+    },
+    {
+      "id": "20_Team Building Programme-18",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Strategies\n\n- Begin with a greeting.\n- Ask an open question.\n- Make a neutral observation about the shared context.\n- Ask for an opinion or appropriate help.\n- Use the **FEELS** and **PALS** topic frameworks from the source pack when generating conversation topics.\n- Check body language and take care with topics that may be sensitive."
+    },
+    {
+      "id": "20_Team Building Programme-19",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Practice ideas from the source\n\nUse Human Bingo as a warm-up, then practise starting conversations in rehabilitation, work and community scenarios."
+    },
+    {
+      "id": "20_Team Building Programme-20",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "## Session 5 — Active listening"
+    },
+    {
+      "id": "20_Team Building Programme-21",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Focus\n\nListen to others, ask relevant questions and share personal opinions with increasing confidence. The source session plan highlights social interaction performance such as gaze, posture, asking, sharing, expressing, sustaining, collaborating, relating and conforming to group expectations."
+    },
+    {
+      "id": "20_Team Building Programme-22",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Ground rules from the source\n\n- Listen without interrupting or talking over another person.\n- Use kind and supportive language.\n- Ask appropriate questions.\n- Maintain confidentiality within the limits explained by the facilitator.\n- Alert facilitators if feeling unwell or needing support."
+    },
+    {
+      "id": "20_Team Building Programme-23",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Practice ideas from the source\n\n- **Would you rather?:** initiate interaction, explain a preference and relate to different viewpoints.\n- **15 questions:** work together to identify an item using yes-or-no questions. Practise generating questions, sharing opinions, collaborating and reaching a decision.\n\nThe activity can be graded by changing the familiarity of the item, the number of questions, the level of facilitator prompting or the amount of group structure."
+    },
+    {
+      "id": "20_Team Building Programme-24",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "## Session 6 — Maintaining and ending a conversation"
+    },
+    {
+      "id": "20_Team Building Programme-25",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Focus\n\nSustain an interaction to show interest, gather information and relate to another person, then close it in a way that fits the context and social cues."
+    },
+    {
+      "id": "20_Team Building Programme-26",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Maintaining strategies\n\n- Ask follow-up and open questions.\n- Prepare a few appropriate topics.\n- Share concise, relevant stories or examples.\n- Watch the other person's body language and level of engagement.\n- Make space for the other person to contribute."
+    },
+    {
+      "id": "20_Team Building Programme-27",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Ending strategies\n\n- Notice whether the conversation has a planned or unplanned duration.\n- Attend to verbal and non-verbal cues that the interaction is ending.\n- Summarise, express gratitude or state a time constraint.\n- Use a direct and polite closing.\n- Agree on a next contact when appropriate."
+    },
+    {
+      "id": "20_Team Building Programme-28",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Practice ideas from the source\n\nRole-play both maintaining and ending conversations, then reflect on timing, reciprocity and cues that influenced the interaction."
+    },
+    {
+      "id": "20_Team Building Programme-29",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "## Session 7 — Teamwork skills"
+    },
+    {
+      "id": "20_Team Building Programme-30",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Focus\n\nWork interdependently toward a shared goal. The source links teamwork with productivity, problem-solving, learning, communication and relationships."
+    },
+    {
+      "id": "20_Team Building Programme-31",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Skills\n\n- Active listening\n- Communication\n- Delegation\n- Problem-solving\n- Conflict resolution\n- Open-mindedness"
+    },
+    {
+      "id": "20_Team Building Programme-32",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Practice ideas from the source\n\n- **Stable bridge:** plan, divide roles, build and adapt as a group.\n- **Telephone game:** compare how information changes across communication methods and levels of structure.\n\nAfter each task, reflect on role clarity, shared decision-making, communication breakdowns and what helped the group adapt."
+    },
+    {
+      "id": "20_Team Building Programme-33",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "## Session 8 — Conflict resolution"
+    },
+    {
+      "id": "20_Team Building Programme-34",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Focus\n\nDistinguish healthy disagreement from unhelpful conflict. Practise approaches that support relationships, trust, understanding, collaboration and emotional regulation."
+    },
+    {
+      "id": "20_Team Building Programme-35",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Strategies\n\n- Stay calm and composed before responding.\n- Use “I” statements.\n- Describe observable facts rather than treating emotions or assumptions as facts.\n- Listen to the other person's perspective.\n- Look for a workable, mutually acceptable outcome.\n- Know when to pause or leave an interaction and seek support."
+    },
+    {
+      "id": "20_Team Building Programme-36",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "### Practice ideas from the source\n\nRole-play everyday disagreements such as renovation noise, saving a seat in a shared food space or a missed project deadline. Identify the issue, each person's perspective, a respectful response and a possible next step."
+    },
+    {
+      "id": "20_Team Building Programme-37",
+      "title": "Team Building Programme",
+      "source": "Knowledge Base/20_Team Building Programme.md",
+      "content": "## Using the programme in reflection or supervision\n\nThe companion can use this programme to help a student:\n\n- identify the session skill most relevant to an observed interaction;\n- distinguish an observation from an interpretation;\n- generate alternative explanations for social cues;\n- plan a graded group activity;\n- prepare a focused question for supervision;\n- reflect on what happened, what evidence supports the interpretation and what to try next.\n\nThe companion should not infer a client's diagnosis, prescribe an intervention or make a competence decision from this resource. Where the available excerpt does not answer the student's question, it should say so clearly."
     }
   ]
 }

@@ -1,5 +1,6 @@
-import { CompanionFlow } from "@/components/companion-flow";
+import { Suspense } from "react";
+import { AskCompanion } from "@/components/ask-companion";
 
 export default function CompanionPage() {
-  return <CompanionFlow />;
+  return <Suspense><AskCompanion /></Suspense>;
 }

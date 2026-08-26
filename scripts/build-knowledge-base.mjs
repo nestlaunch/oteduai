@@ -1,9 +1,10 @@
-import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const appRoot = process.cwd();
 const knowledgeRoot = path.resolve(appRoot, "..", "Knowledge Base");
 const outputPath = path.resolve(appRoot, "src", "generated", "knowledge-base.json");
+const functionsGeneratedPath = path.resolve(appRoot, "functions", "_generated", "knowledge-base.json");
 const maxChunkLength = 2_600;
 
 function cleanMarkdown(value) {
@@ -89,5 +90,11 @@ await writeFile(
   `${JSON.stringify({ documents, chunks }, null, 2)}\n`,
   "utf8",
 );
+
+await mkdir(path.dirname(functionsGeneratedPath), { recursive: true });
+await copyFile(outputPath, functionsGeneratedPath);
+for (const file of ["privacy-scan.ts", "reasoning-routes.ts", "evidence-feed.ts", "source-processing.ts"]) {
+  await copyFile(path.resolve(appRoot, "src", "lib", file), path.resolve(appRoot, "functions", "_shared", file));
+}
 
 console.log(`Indexed ${documents.length} approved Markdown files into ${chunks.length} chunks.`);

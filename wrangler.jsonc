@@ -1,34 +1,23 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "main": ".open-next/worker.js",
   "name": "ot-learning-companion",
-  "compatibility_date": "2026-07-14",
+  "pages_build_output_dir": "./out",
+  "compatibility_date": "2026-07-15",
   "compatibility_flags": [
     "nodejs_compat"
   ],
   "vars": {
-    "OPENAI_BASE_URL": "https://api.openai.com/v1",
-    "OPENAI_MODEL": "gpt-5-mini"
+    "GEMINI_BASE_URL": "https://generativelanguage.googleapis.com/v1beta",
+    "GEMINI_MODEL": "gemini-3.5-flash",
+    "NCBI_TOOL": "ot_learning_companion",
+    "NCBI_EMAIL": ""
   },
-  "secrets": {
-    "required": [
-      "OPENAI_API_KEY"
-    ]
-  },
-  "assets": {
-    "directory": ".open-next/assets",
-    "binding": "ASSETS"
-  },
-  "services": [
+  "d1_databases": [
     {
-      "binding": "WORKER_SELF_REFERENCE",
-      "service": "ot-learning-companion"
+      "binding": "DB",
+      "database_name": "ot-learning-companion-db",
+      "database_id": "9b9c0930-0db1-486d-937a-181387020fc8",
+      "migrations_dir": "./migrations"
     }
-  ],
-  "images": {
-    "binding": "IMAGES"
-  },
-  "observability": {
-    "enabled": true
-  }
+  ]
 }
